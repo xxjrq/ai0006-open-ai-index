@@ -1,0 +1,435 @@
+{
+  "slug": "open-weight-llm",
+  "domain": "llm",
+  "domainLabel": "Foundation LLMs",
+  "title": "2026 Local & Open-Weight LLM Leaderboard — Self-Hosting (Ollama / vLLM)",
+  "shortTitle": "Local / Open-Weight",
+  "subtitle": "Top official open-weight models for local deployment ranked by intelligence, coding, and throughput (official releases only — no uncensored rankings)",
+  "description": "Live 2026 local & open-weight LLM leaderboard comparing self-hostable models (DeepSeek, Kimi, Qwen, GLM, gpt-oss-120b, Mistral) for Ollama and vLLM across reasoning intelligence, coding accuracy, and token throughput. Standard official weights only; no uncensored/abliterated scores are published.",
+  "metricLabel": "Intelligence Index",
+  "methodology": "Open-weight subset filtered from Artificial Analysis benchmarks and ranked by full-precision Intelligence Index with coding, speed, and context metrics. Coverage note: we track official unmodified open-weight releases only and do not publish separate uncensored or abliterated model rankings.",
+  "latestDate": "2026-12-30",
+  "sourceName": "Artificial Analysis (Open Weights)",
+  "sourceUrls": [
+    "https://artificialanalysis.ai/leaderboards/models"
+  ],
+  "ai0006Url": "https://ai0006.com/rankings/open-weight-llm",
+  "itemCount": 21,
+  "items": [
+    {
+      "rank": 1,
+      "id": "kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro",
+      "provider": "Kimi",
+      "country": "China",
+      "isOpenSource": true,
+      "score": 43.2,
+      "scoreDisplay": "43.2",
+      "summary": "35 tok/s · Coding 69.2% · Reasoning 52.5% · $2/$10 per 1M · 1M ctx",
+      "modelSlug": "kimi-k3-1-pro",
+      "ai0006ModelUrl": "https://ai0006.com/models/kimi-k3-1-pro",
+      "officialUrl": "https://artificialanalysis.ai/models/kimi-k3-1-pro",
+      "repo": null,
+      "tags": [
+        "China",
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 2,
+      "id": "ling-3-3-flash",
+      "name": "Ling 3.3 Flash",
+      "provider": "InclusionAI",
+      "country": "China",
+      "isOpenSource": true,
+      "score": 41.1,
+      "scoreDisplay": "41.1",
+      "summary": "204 tok/s · Coding 61.1% · $0.35/$1.4 per 1M · 1M ctx",
+      "modelSlug": "ling-3-3-flash",
+      "ai0006ModelUrl": "https://ai0006.com/models/ling-3-3-flash",
+      "officialUrl": "https://artificialanalysis.ai/models/ling-3-3-flash",
+      "repo": null,
+      "tags": [
+        "China",
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 3,
+      "id": "deepseek-v4-1-flash",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "provider": "DeepSeek",
+      "country": "China",
+      "isOpenSource": true,
+      "score": 39.6,
+      "scoreDisplay": "39.6",
+      "summary": "222 tok/s · Coding 55.6% · $0.3/$1.2 per 1M · 1M ctx",
+      "modelSlug": "deepseek-v4-1-flash",
+      "ai0006ModelUrl": "https://ai0006.com/models/deepseek-v4-1-flash",
+      "officialUrl": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
+      "repo": null,
+      "tags": [
+        "China",
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 4,
+      "id": "glm-5-4",
+      "name": "GLM-5.4",
+      "provider": "Z.ai",
+      "country": "Global",
+      "isOpenSource": true,
+      "score": 37.2,
+      "scoreDisplay": "37.2",
+      "summary": "111 tok/s · Coding 46.5% · $1.4/$4.4 per 1M · 1M ctx",
+      "modelSlug": "glm-5-4",
+      "ai0006ModelUrl": "https://ai0006.com/models/glm-5-4",
+      "officialUrl": "https://artificialanalysis.ai/models/glm-5-4",
+      "repo": null,
+      "tags": [
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 5,
+      "id": "mistral-5-0-flash",
+      "name": "Mistral 5 Flash",
+      "provider": "Mistral",
+      "country": "France",
+      "isOpenSource": true,
+      "score": 36.7,
+      "scoreDisplay": "36.7",
+      "summary": "167 tok/s · Coding 44.4% · $0.21/$0.6 per 1M · 1M ctx",
+      "modelSlug": "mistral-5-0-flash",
+      "ai0006ModelUrl": "https://ai0006.com/models/mistral-5-0-flash",
+      "officialUrl": "https://artificialanalysis.ai/models/mistral-5-0-flash",
+      "repo": null,
+      "tags": [
+        "Global",
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 6,
+      "id": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "provider": "Amazon",
+      "country": "USA",
+      "isOpenSource": true,
+      "score": 35.1,
+      "scoreDisplay": "35.1",
+      "summary": "328 tok/s · Coding 50% · $1/$3 per 1M · 1M ctx",
+      "modelSlug": "amazon-ergo",
+      "ai0006ModelUrl": "https://ai0006.com/models/amazon-ergo",
+      "officialUrl": "https://artificialanalysis.ai/models/amazon-ergo",
+      "repo": null,
+      "tags": [
+        "Global",
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 7,
+      "id": "mistral-5-0-nano",
+      "name": "Mistral 5 Nano",
+      "provider": "Mistral",
+      "country": "France",
+      "isOpenSource": true,
+      "score": 33.5,
+      "scoreDisplay": "33.5",
+      "summary": "283 tok/s · Coding 33.8% · $0.1/$0.3 per 1M · 1M ctx",
+      "modelSlug": "mistral-5-nano",
+      "ai0006ModelUrl": "https://ai0006.com/models/mistral-5-nano",
+      "officialUrl": "https://artificialanalysis.ai/models/mistral-5-0-nano",
+      "repo": null,
+      "tags": [
+        "Global",
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 8,
+      "id": "tencent-hy4",
+      "name": "Tencent Hy4",
+      "provider": "Tencent",
+      "country": "China",
+      "isOpenSource": true,
+      "score": 32.2,
+      "scoreDisplay": "32.2",
+      "summary": "93 tok/s · Coding 37.9% · $0.83/$2.5 per 1M · 1M ctx",
+      "modelSlug": "tencent-hy4",
+      "ai0006ModelUrl": "https://ai0006.com/models/tencent-hy4",
+      "officialUrl": "https://artificialanalysis.ai/models/tencent-hy4",
+      "repo": null,
+      "tags": [
+        "China",
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 9,
+      "id": "muse-glimmer-1-5",
+      "name": "Muse Glimmer 1.5",
+      "provider": "Meta",
+      "country": "USA",
+      "isOpenSource": true,
+      "score": 31,
+      "scoreDisplay": "31.0",
+      "summary": "201 tok/s · Coding 34.8% · $0.3/$1.2 per 1M · 1M ctx",
+      "modelSlug": "muse-glimmer-1-5",
+      "ai0006ModelUrl": "https://ai0006.com/models/muse-glimmer-1-5",
+      "officialUrl": "https://artificialanalysis.ai/models/muse-glimmer-1-5",
+      "repo": null,
+      "tags": [
+        "Global",
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 10,
+      "id": "ernie-5-5-flash",
+      "name": "ERNIE 5.5 Flash Preview",
+      "provider": "Baidu",
+      "country": "China",
+      "isOpenSource": true,
+      "score": 28.9,
+      "scoreDisplay": "28.9",
+      "summary": "204 tok/s · Coding 30.3% · $0.28/$1.13 per 1M · 1M ctx",
+      "modelSlug": "ernie-5-5-flash-preview",
+      "ai0006ModelUrl": "https://ai0006.com/models/ernie-5-5-flash-preview",
+      "officialUrl": "https://artificialanalysis.ai/models/ernie-5-5-flash",
+      "repo": null,
+      "tags": [
+        "China",
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 11,
+      "id": "inkling-2-small",
+      "name": "Inkling 2 Small",
+      "provider": "Thinking Machines",
+      "country": "Global",
+      "isOpenSource": true,
+      "score": 27.9,
+      "scoreDisplay": "27.9",
+      "summary": "128 tok/s · Coding 14.1% · Reasoning 44.1% · $0.3/$1 per 1M · 1M ctx",
+      "modelSlug": null,
+      "ai0006ModelUrl": null,
+      "officialUrl": "https://artificialanalysis.ai/models/inkling-2-small",
+      "repo": null,
+      "tags": [
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 12,
+      "id": "mimo-v2-6-pro",
+      "name": "MiMo-V2.6-Pro",
+      "provider": "Xiaomi",
+      "country": "China",
+      "isOpenSource": true,
+      "score": 27.5,
+      "scoreDisplay": "27.5",
+      "summary": "224 tok/s · Coding 35.9% · Reasoning 49.4% · $0.43/$0.87 per 1M · 1M ctx",
+      "modelSlug": null,
+      "ai0006ModelUrl": null,
+      "officialUrl": "https://artificialanalysis.ai/models/mimo-v2-6-pro",
+      "repo": null,
+      "tags": [
+        "China",
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 13,
+      "id": "glm-5-3-flash",
+      "name": "GLM-5.3-Flash",
+      "provider": "Z.ai",
+      "country": "Global",
+      "isOpenSource": true,
+      "score": 25.9,
+      "scoreDisplay": "25.9",
+      "summary": "61 tok/s · Coding 32.8% · Reasoning 39.9% · $0.15/$0.5 per 1M · 1M ctx",
+      "modelSlug": "glm-5-3-flash",
+      "ai0006ModelUrl": "https://ai0006.com/models/glm-5-3-flash",
+      "officialUrl": "https://artificialanalysis.ai/models/glm-5-3-flash",
+      "repo": null,
+      "tags": [
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 14,
+      "id": "mistral-large-4",
+      "name": "Mistral Large 4",
+      "provider": "Mistral",
+      "country": "France",
+      "isOpenSource": true,
+      "score": 24.4,
+      "scoreDisplay": "24.4",
+      "summary": "109 tok/s · Coding 24.7% · $0.7/$2.1 per 1M · 1M ctx",
+      "modelSlug": null,
+      "ai0006ModelUrl": null,
+      "officialUrl": "https://artificialanalysis.ai/models/mistral-large-4",
+      "repo": null,
+      "tags": [
+        "Global",
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 15,
+      "id": "qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B",
+      "provider": "Alibaba",
+      "country": "China",
+      "isOpenSource": true,
+      "score": 24,
+      "scoreDisplay": "24.0",
+      "summary": "95 tok/s · Coding 21.7% · $0.06/$0.36 per 1M · 984K ctx",
+      "modelSlug": null,
+      "ai0006ModelUrl": null,
+      "officialUrl": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+      "repo": null,
+      "tags": [
+        "China",
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 16,
+      "id": "tencent-hy4-flash",
+      "name": "Tencent Hy4 Flash",
+      "provider": "Tencent",
+      "country": "China",
+      "isOpenSource": true,
+      "score": 22.3,
+      "scoreDisplay": "22.3",
+      "summary": "125 tok/s · Coding 17.2% · $0.07/$0.28 per 1M · 1M ctx",
+      "modelSlug": null,
+      "ai0006ModelUrl": null,
+      "officialUrl": "https://artificialanalysis.ai/models/tencent-hy4-flash",
+      "repo": null,
+      "tags": [
+        "China",
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 17,
+      "id": "inkling-2-mini",
+      "name": "Inkling 2 Mini",
+      "provider": "Thinking Machines",
+      "country": "Global",
+      "isOpenSource": true,
+      "score": 19,
+      "scoreDisplay": "19.0",
+      "summary": "117 tok/s · Coding 5.6% · $0.15/$0.5 per 1M · 1M ctx",
+      "modelSlug": null,
+      "ai0006ModelUrl": null,
+      "officialUrl": "https://artificialanalysis.ai/models/inkling-2-mini",
+      "repo": null,
+      "tags": [
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 18,
+      "id": "reflection-beam",
+      "name": "Beam 1.0",
+      "provider": "Reflection",
+      "country": "Global",
+      "isOpenSource": true,
+      "score": 15.4,
+      "scoreDisplay": "15.4",
+      "summary": "387 tok/s · Coding 3% · Reasoning 34.7% · $0.33/$1.1 per 1M · 1M ctx",
+      "modelSlug": null,
+      "ai0006ModelUrl": null,
+      "officialUrl": "https://artificialanalysis.ai/models/reflection-beam",
+      "repo": null,
+      "tags": [
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 19,
+      "id": "nemotron-3-5-super-vl",
+      "name": "Nemotron 3.5 Super VL",
+      "provider": "NVIDIA",
+      "country": "USA",
+      "isOpenSource": true,
+      "score": 12.5,
+      "scoreDisplay": "12.5",
+      "summary": "368 tok/s · Coding 0% · Reasoning 30.7% · $0.15/$0.5 per 1M · 1M ctx",
+      "modelSlug": null,
+      "ai0006ModelUrl": null,
+      "officialUrl": "https://artificialanalysis.ai/models/nemotron-3-5-super-vl",
+      "repo": null,
+      "tags": [
+        "Global",
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 20,
+      "id": "command-a-plus",
+      "name": "Command A+",
+      "provider": "Cohere",
+      "country": "Canada",
+      "isOpenSource": true,
+      "score": 5.9,
+      "scoreDisplay": "5.9",
+      "summary": "162 tok/s · Coding 0.5% · Reasoning 12% · $0/$0 per 1M · 192K ctx",
+      "modelSlug": null,
+      "ai0006ModelUrl": null,
+      "officialUrl": "https://artificialanalysis.ai/models/command-a-plus",
+      "repo": null,
+      "tags": [
+        "Global",
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    },
+    {
+      "rank": 21,
+      "id": "north-mini-code",
+      "name": "North Mini Code",
+      "provider": "Cohere",
+      "country": "Canada",
+      "isOpenSource": true,
+      "score": 3.3,
+      "scoreDisplay": "3.3",
+      "summary": "247 tok/s · Coding 0% · Reasoning 11.1% · $0/$0 per 1M · 256K ctx",
+      "modelSlug": null,
+      "ai0006ModelUrl": null,
+      "officialUrl": "https://artificialanalysis.ai/models/north-mini-code",
+      "repo": null,
+      "tags": [
+        "Global",
+        "Open Weights"
+      ],
+      "secondaryMetrics": []
+    }
+  ]
+}

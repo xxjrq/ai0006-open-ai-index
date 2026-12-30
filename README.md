@@ -1,0 +1,135 @@
+# ai0006 Open AI Index
+
+[![Tracked Models](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/xxjrq/ai0006-open-ai-index/main/badges/models-tracked.json)](https://ai0006.com/models)
+[![Live Free LLM APIs](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/xxjrq/ai0006-open-ai-index/main/badges/free-endpoints.json)](https://ai0006.com/free-llm-api)
+[![Indexed MCP Servers](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/xxjrq/ai0006-open-ai-index/main/badges/mcp-servers.json)](https://ai0006.com/mcp)
+[![Daily Sync](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/xxjrq/ai0006-open-ai-index/main/badges/last-sync.json)](https://ai0006.com/rankings/coding-agent-models)
+
+Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0**, **Global Intelligence**, **Open-Weight LLMs**), active **OpenRouter `:free` API endpoints**, and **trending MCP repositories**—maintained by **[ai0006.com](https://ai0006.com/)**.
+
+> **Snapshot:** `2026-12-30` · **Models Tracked:** `518` · **Leaderboards:** `11` · **Free Endpoints:** `18` · **MCP Servers:** `143`  
+> **Zero-Fabrication Policy:** Every number comes from verified upstream records. Missing metrics are marked `N/A`. See [`METHODOLOGY.md`](./METHODOLOGY.md).
+
+---
+
+## Interactive Explorer & Developer Calculators on ai0006.com
+
+| Resource | What It Solves | Live URL |
+| :--- | :--- | :--- |
+| **Coding LLM Leaderboard** | Terminal-Bench 4.0 autonomous CLI scores, `tok/s` speed, and $/1M pricing | [https://ai0006.com/rankings/coding-agent-models](https://ai0006.com/rankings/coding-agent-models) |
+| **Free LLM API Radar** | Live OpenRouter `:free` endpoints + no-card provider reset rules | [https://ai0006.com/free-llm-api](https://ai0006.com/free-llm-api) |
+| **API Pricing Calculator** | Multi-model input/output token cost & monthly spend comparison | [https://ai0006.com/tools/llm-api-pricing-calculator](https://ai0006.com/tools/llm-api-pricing-calculator) |
+| **Local VRAM Calculator** | FP16 / Q8 / Q4 weights + KV cache + CUDA overhead GPU sizer | [https://ai0006.com/tools/vram-calculator](https://ai0006.com/tools/vram-calculator) |
+| **MCP Config Generator** | 143 MCP servers with Cursor / Claude Code / Windows `cmd /c` JSON | [https://ai0006.com/tools/mcp-config-generator](https://ai0006.com/tools/mcp-config-generator) |
+| **Claude Code Config Builder** | Least-privilege `.claude/settings.json` deny rules & `CLAUDE.md` templates | [https://ai0006.com/tools/claude-code-config](https://ai0006.com/tools/claude-code-config) |
+| **AI Chat Playground** | Side-by-side multi-model prompt cost & latency comparator | [https://ai0006.com/tools/ai-chat-playground](https://ai0006.com/tools/ai-chat-playground) |
+
+---
+
+## Terminal-Bench 4.0 Coding Leaderboard (Top 12)
+
+Full 40-model table in [`rankings/coding-agent-models.md`](./rankings/coding-agent-models.md) or interactively at **[ai0006.com/rankings/coding-agent-models](https://ai0006.com/rankings/coding-agent-models)**:
+
+| Rank | Model | Provider | Open Weights | TB 4.0 | Speed | Input / Output (1M) |
+| ---: | :--- | :--- | :---: | :---: | :---: | :---: |
+| 1 | [Claude Opus 5.6](https://ai0006.com/models/claude-opus-5-6) | Anthropic | No | 73.7% | 123 tok/s | $4.00 / $20.00 |
+| 2 | [Kimi K3.1 Pro](https://ai0006.com/models/kimi-k3-1-pro) | Kimi | Yes | 67.2% | 35 tok/s | $2.00 / $10.00 |
+| 3 | [GPT-6.3 Astra](https://ai0006.com/models/gpt-6-3-astra) | OpenAI | No | 66.7% | 54 tok/s | $8.00 / $40.00 |
+| 4 | [Gemini 4 Carbon](https://ai0006.com/models/gemini-4-carbon) | Google | No | 65.2% | 67 tok/s | $4.00 / $20.00 |
+| 5 | [Gemini 4 Neon](https://ai0006.com/models/gemini-4-neon) | Google | No | 63.6% | 109 tok/s | $3.00 / $15.00 |
+| 6 | [Claude Sonnet 5.6](https://ai0006.com/models/claude-sonnet-5-6) | Anthropic | No | 62.6% | 156 tok/s | $2.00 / $10.00 |
+| 7 | [Gemini Helium](https://ai0006.com/models/gemini-helium) | Google | No | 62.1% | 189 tok/s | $1.50 / $7.50 |
+| 8 | [Claude Fable 5.2](https://ai0006.com/models/claude-fable-5-2) | Anthropic | No | 61.6% | 107 tok/s | $8.00 / $40.00 |
+| 9 | [Ling 3.3 Flash](https://ai0006.com/models/ling-3-3-flash) | InclusionAI | Yes | 61.1% | 204 tok/s | $0.35 / $1.40 |
+| 10 | [GPT-6.2 Sol](https://ai0006.com/models/gpt-6-2-sol) | OpenAI | No | 60.1% | 82 tok/s | $2.00 / $10.00 |
+| 11 | [Kimi K3.2 Flash](https://ai0006.com/models/kimi-k3-2-flash) | Kimi | No | 58.6% | 142 tok/s | $0.30 / $1.20 |
+| 12 | [MiniMax-M4](https://ai0006.com/models/minimax-m4) | MiniMax | No | 58.6% | 78 tok/s | $0.80 / $3.10 |
+
+---
+
+## Global Composite LLM Leaderboard (Top 8)
+
+Full 43-model table in [`rankings/global-llm.md`](./rankings/global-llm.md) or interactively at **[ai0006.com/rankings/global-llm](https://ai0006.com/rankings/global-llm)**:
+
+| Rank | Model | Provider | Intelligence Index | Context | Input / Output (1M) |
+| ---: | :--- | :--- | :---: | :---: | :---: |
+| 1 | [Claude Opus 5.6](https://ai0006.com/models/claude-opus-5-6) | Anthropic | 65 | 1M | $4.00 / $20.00 |
+| 2 | [Claude Fable 5.2](https://ai0006.com/models/claude-fable-5-2) | Anthropic | 62 | 1M | $8.00 / $40.00 |
+| 3 | [GPT-6.3 Astra](https://ai0006.com/models/gpt-6-3-astra) | OpenAI | 61 | 1.1M | $8.00 / $40.00 |
+| 4 | [Gemini 4 Neon](https://ai0006.com/models/gemini-4-neon) | Google | 59 | 1M | $3.00 / $15.00 |
+| 5 | [Claude Sonnet 5.6](https://ai0006.com/models/claude-sonnet-5-6) | Anthropic | 59 | 1M | $2.00 / $10.00 |
+| 6 | [Gemini 4 Carbon](https://ai0006.com/models/gemini-4-carbon) | Google | 55 | 1M | $4.00 / $20.00 |
+| 7 | [Gemini Helium](https://ai0006.com/models/gemini-helium) | Google | 55 | 1M | $1.50 / $7.50 |
+| 8 | [GPT-6.2 Sol](https://ai0006.com/models/gpt-6-2-sol) | OpenAI | 54 | 1.1M | $2.00 / $10.00 |
+
+---
+
+## All 11 Mirrored Leaderboards
+
+Browse [`rankings/README.md`](./rankings/README.md):
+
+- [Global & Arena LLM](./rankings/global-llm.md) (43 entries · [Live Web View](https://ai0006.com/rankings/global-llm))
+- [Chinese LLMs](./rankings/domestic-llm.md) (50 entries · [Live Web View](https://ai0006.com/rankings/domestic-llm))
+- [AI Video (T2V)](./rankings/video-models.md) (45 entries · [Live Web View](https://ai0006.com/rankings/video-models))
+- [Image-to-Video](./rankings/image-to-video.md) (45 entries · [Live Web View](https://ai0006.com/rankings/image-to-video))
+- [AI Image (T2I)](./rankings/image-models.md) (65 entries · [Live Web View](https://ai0006.com/rankings/image-models))
+- [Local / Open-Weight](./rankings/open-weight-llm.md) (21 entries · [Live Web View](https://ai0006.com/rankings/open-weight-llm))
+- [Speed (tok/s)](./rankings/llm-speed.md) (65 entries · [Live Web View](https://ai0006.com/rankings/llm-speed))
+- [Best Value LLMs](./rankings/llm-value.md) (40 entries · [Live Web View](https://ai0006.com/rankings/llm-value))
+- [LLM Coding (TB 4.0)](./rankings/coding-agent-models.md) (40 entries · [Live Web View](https://ai0006.com/rankings/coding-agent-models))
+- [Top AI Labs](./rankings/ai-companies.md) (23 entries · [Live Web View](https://ai0006.com/rankings/ai-companies))
+- [OpenRouter Usage](./rankings/llm-usage-openrouter.md) (15 entries · [Live Web View](https://ai0006.com/rankings/llm-usage-openrouter))
+
+---
+
+## Awesome Free LLM API Pool (18 Active)
+
+See the complete live-synced guide in **[`awesome-free-llm-api.md`](./awesome-free-llm-api.md)** or filter live endpoints at **[ai0006.com/free-llm-api](https://ai0006.com/free-llm-api)**.
+
+---
+
+## Trending GitHub MCP Repositories (Top 10)
+
+Full 30-repo JSON in [`data/mcp-trending.json`](./data/mcp-trending.json) · Interactive MCP Directory (143 presets) at **[ai0006.com/mcp](https://ai0006.com/mcp)**:
+
+| Repository | Stars | Language | Summary |
+| :--- | ---: | :---: | :--- |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 216,035 | TypeScript | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. |
+| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 111,084 | Python | 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 110,420 | TypeScript | An open-source AI agent that brings the power of Gemini directly into your terminal. |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 96,524 | TypeScript | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 88,938 | Python | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
+| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 85,685 | TypeScript | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Code |
+| [upstash/context7](https://github.com/upstash/context7) | 67,159 | TypeScript | Context7 Platform -- Up-to-date docs for AI agents |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 65,002 | TypeScript | Chrome DevTools for coding agents |
+| [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | 64,994 | TypeScript | Open-source MCP server repository (TypeScript) on GitHub. |
+| [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 50,489 | C | Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection. |
+
+---
+
+## Machine-Readable JSON Datasets
+
+Consume directly from `data/`:
+
+- `data/meta.json` — Sync timestamp, source health, and aggregate counts
+- `data/coding-agent-models.json` — Terminal-Bench 4.0 coding leaderboard
+- `data/global-llm.json` — Composite global LLM leaderboard
+- `data/open-weight-llm.json` — Open-weight self-hostable models leaderboard
+- `data/rankings-summary.json` — All 11 leaderboards in one sanitized bundle
+- `data/free-models.json` — 18 active OpenRouter free endpoints
+- `data/free-api-catalog.json` — Curated no-card free-tier provider reset rules
+- `data/mcp-trending.json` — Top 30 trending GitHub MCP repositories
+- `data/models-pricing.json` — 518 models pricing, context, and benchmark metadata
+- `data/mcp-servers-index.json` — 143 MCP server presets
+
+## Embed Live Shields.io Badges
+
+```markdown
+[![Tracked AI Models](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/xxjrq/ai0006-open-ai-index/main/badges/models-tracked.json)](https://ai0006.com/models)
+[![Live Free LLM APIs](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/xxjrq/ai0006-open-ai-index/main/badges/free-endpoints.json)](https://ai0006.com/free-llm-api)
+```
+
+## License & Attribution
+
+- **Export & Scripts:** [MIT License](./LICENSE)
+- **Web Explorer & Calculators:** [https://ai0006.com](https://ai0006.com)

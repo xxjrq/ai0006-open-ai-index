@@ -1,0 +1,2277 @@
+[
+  {
+    "slug": "playwright",
+    "ai0006Url": "https://ai0006.com/mcp/playwright",
+    "name": "Playwright MCP",
+    "packageName": "@playwright/mcp@latest",
+    "category": "Browser Automation",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Playwright MCP server letting AI agents navigate pages, inspect accessibility trees, check console errors, and verify UI states.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "filesystem",
+    "ai0006Url": "https://ai0006.com/mcp/filesystem",
+    "name": "Filesystem MCP",
+    "packageName": "@modelcontextprotocol/server-filesystem",
+    "category": "Local Filesystem",
+    "command": "npx",
+    "clients": [
+      "Claude Desktop",
+      "Cursor",
+      "Claude Code",
+      "Windsurf"
+    ],
+    "summary": "Official sandboxed filesystem MCP server restricting AI read/write access strictly to explicitly allowlisted project directories.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "github",
+    "ai0006Url": "https://ai0006.com/mcp/github",
+    "name": "GitHub MCP",
+    "packageName": "@modelcontextprotocol/server-github",
+    "category": "Git & Code Review",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Standard GitHub MCP integration for searching repositories, reading Issues/PR diffs, and automating code review workflows.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "postgres",
+    "ai0006Url": "https://ai0006.com/mcp/postgres",
+    "name": "PostgreSQL MCP",
+    "packageName": "@modelcontextprotocol/server-postgres",
+    "category": "Databases",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Read-only PostgreSQL MCP server enabling AI assistants to inspect table schemas, indexes, and run diagnostic SELECT queries.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "supabase",
+    "ai0006Url": "https://ai0006.com/mcp/supabase",
+    "name": "Supabase MCP",
+    "packageName": "@supabase/mcp-server-supabase@latest",
+    "category": "Databases & BaaS",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Official Supabase MCP server for inspecting Postgres schemas, verifying RLS policies, checking logs, and managing migrations.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "sqlite",
+    "ai0006Url": "https://ai0006.com/mcp/sqlite",
+    "name": "SQLite MCP",
+    "packageName": "mcp-server-sqlite",
+    "category": "Databases",
+    "command": "uvx",
+    "clients": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor"
+    ],
+    "summary": "Lightweight MCP server for local SQLite files—ideal for prototyping, local analytics, and desktop app debugging.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "puppeteer",
+    "ai0006Url": "https://ai0006.com/mcp/puppeteer",
+    "name": "Puppeteer MCP",
+    "packageName": "@modelcontextprotocol/server-puppeteer",
+    "category": "Browser Automation",
+    "command": "npx",
+    "clients": [
+      "Claude Desktop",
+      "Cursor",
+      "Claude Code"
+    ],
+    "summary": "Classic headless Chrome MCP server for web navigation, screenshots, form interaction, and JavaScript evaluation.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "fetch",
+    "ai0006Url": "https://ai0006.com/mcp/fetch",
+    "name": "Web Fetch MCP",
+    "packageName": "mcp-server-fetch",
+    "category": "Web & Research",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official web fetch MCP converting live web pages into clean Markdown so coding agents always read up-to-date docs.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "memory",
+    "ai0006Url": "https://ai0006.com/mcp/memory",
+    "name": "Knowledge Graph Memory MCP",
+    "packageName": "@modelcontextprotocol/server-memory",
+    "category": "Memory & Context",
+    "command": "npx",
+    "clients": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor"
+    ],
+    "summary": "Local knowledge-graph MCP providing persistent entity and relation memory across separate AI sessions.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "sequential-thinking",
+    "ai0006Url": "https://ai0006.com/mcp/sequential-thinking",
+    "name": "Sequential Thinking MCP",
+    "packageName": "@modelcontextprotocol/server-sequential-thinking",
+    "category": "Reasoning & Planning",
+    "command": "npx",
+    "clients": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Official structured reasoning MCP enabling dynamic multi-step problem decomposition, hypothesis revision, and planning.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "brave-search",
+    "ai0006Url": "https://ai0006.com/mcp/brave-search",
+    "name": "Brave Search MCP",
+    "packageName": "@modelcontextprotocol/server-brave-search",
+    "category": "Web & Research",
+    "command": "npx",
+    "clients": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor"
+    ],
+    "summary": "Privacy-first live web & news search MCP for local AI assistants, backed by Brave Search API (2,000 free queries/mo).",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "notion",
+    "ai0006Url": "https://ai0006.com/mcp/notion",
+    "name": "Notion MCP",
+    "packageName": "@notionhq/notion-mcp-server",
+    "category": "Productivity & Docs",
+    "command": "npx",
+    "clients": [
+      "Claude Desktop",
+      "Cursor",
+      "Claude Code"
+    ],
+    "summary": "Official Notion MCP server to search workspace wikis, read product specs, and update project trackers directly from your AI client.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "slack",
+    "ai0006Url": "https://ai0006.com/mcp/slack",
+    "name": "Slack MCP",
+    "packageName": "@modelcontextprotocol/server-slack",
+    "category": "Productivity & Docs",
+    "command": "npx",
+    "clients": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor"
+    ],
+    "summary": "Connect AI assistants to Slack channels and threads to summarize incident discussions, extract action items, and draft updates.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "cloudflare",
+    "ai0006Url": "https://ai0006.com/mcp/cloudflare",
+    "name": "Cloudflare MCP",
+    "packageName": "@cloudflare/mcp-server-cloudflare",
+    "category": "Cloud & DevOps",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Official Cloudflare MCP server for inspecting Workers, D1 databases, KV namespaces, R2 buckets, and edge logs from your IDE.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "docker",
+    "ai0006Url": "https://ai0006.com/mcp/docker",
+    "name": "Docker MCP",
+    "packageName": "mcp-server-docker",
+    "category": "Cloud & DevOps",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Local Docker MCP server allowing AI assistants to inspect running containers, read logs, and diagnose compose stacks.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "git",
+    "ai0006Url": "https://ai0006.com/mcp/git",
+    "name": "Git MCP",
+    "packageName": "mcp-server-git",
+    "category": "Git & Code Review",
+    "command": "uvx",
+    "clients": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor"
+    ],
+    "summary": "Official Git MCP server for reading commit logs, diffing branches, bisecting regressions, and drafting clean commit messages.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "figma",
+    "ai0006Url": "https://ai0006.com/mcp/figma",
+    "name": "Figma MCP",
+    "packageName": "figma-developer-mcp",
+    "category": "Design to Code",
+    "command": "npx",
+    "clients": [
+      "Cursor",
+      "Claude Code",
+      "Windsurf"
+    ],
+    "summary": "Fetch Figma layout trees, spacing tokens, typography, and colors directly into Cursor or Claude Code for pixel-accurate UI builds.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "firecrawl",
+    "ai0006Url": "https://ai0006.com/mcp/firecrawl",
+    "name": "Firecrawl MCP",
+    "packageName": "firecrawl-mcp",
+    "category": "Web & Scraping",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "High-reliability web scraping and crawl-to-Markdown MCP supporting JS-rendered sites and structured JSON extraction.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "exa",
+    "ai0006Url": "https://ai0006.com/mcp/exa",
+    "name": "Exa Search MCP",
+    "packageName": "exa-mcp-server",
+    "category": "Web & Research",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Neural semantic search MCP built for developers—excels at finding fresh GitHub examples, papers, and technical docs.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "sentry",
+    "ai0006Url": "https://ai0006.com/mcp/sentry",
+    "name": "Sentry MCP",
+    "packageName": "@sentry/mcp-server",
+    "category": "Observability & QA",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Pull live Sentry stack traces, breadcrumbs, and issue context straight into your IDE so AI agents can pinpoint and fix production bugs.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "linear",
+    "ai0006Url": "https://ai0006.com/mcp/linear",
+    "name": "Linear MCP",
+    "packageName": "@linear/mcp-server",
+    "category": "Productivity & Docs",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Connect AI assistants to Linear issues, cycles, and roadmaps to read acceptance criteria and track sprint progress.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "redis",
+    "ai0006Url": "https://ai0006.com/mcp/redis",
+    "name": "Redis MCP",
+    "packageName": "@modelcontextprotocol/server-redis",
+    "category": "Databases",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Inspect Redis keys, TTLs, hashes, and queue backlogs directly from your AI coding assistant.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "mysql",
+    "ai0006Url": "https://ai0006.com/mcp/mysql",
+    "name": "MySQL MCP",
+    "packageName": "mcp-server-mysql",
+    "category": "Databases",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "MySQL / MariaDB MCP server for inspecting table schemas, foreign keys, and diagnosing slow SQL queries safely.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "time",
+    "ai0006Url": "https://ai0006.com/mcp/time",
+    "name": "Time & Timezone MCP",
+    "packageName": "mcp-server-time",
+    "category": "Utilities",
+    "command": "uvx",
+    "clients": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor"
+    ],
+    "summary": "Official time & IANA timezone conversion MCP—eliminates LLM current-date blindness and UTC/timezone math errors.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "context7",
+    "ai0006Url": "https://ai0006.com/mcp/context7",
+    "name": "Context7 MCP (Upstash)",
+    "packageName": "@upstash/context7-mcp@latest",
+    "category": "Live Docs & SDKs",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf",
+      "Cline"
+    ],
+    "summary": "Upstash Context7 MCP pulls up-to-date, version-specific framework docs directly into your coding agent prompt—eliminating hallucinated deprecated APIs.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "stripe",
+    "ai0006Url": "https://ai0006.com/mcp/stripe",
+    "name": "Stripe MCP",
+    "packageName": "@stripe/mcp@latest",
+    "category": "Payments & Billing",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Official Stripe MCP server for managing test-mode products, prices, payment links, customers, and subscription troubleshooting.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "vercel",
+    "ai0006Url": "https://ai0006.com/mcp/vercel",
+    "name": "Vercel MCP",
+    "packageName": "@vercel/mcp-adapter",
+    "category": "Cloud & Deployment",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Inspect Vercel deployments, build logs, preview URLs, and project environment settings directly from Claude Code or Cursor.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "kubernetes",
+    "ai0006Url": "https://ai0006.com/mcp/kubernetes",
+    "name": "Kubernetes MCP",
+    "packageName": "mcp-server-kubernetes",
+    "category": "DevOps & K8s",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Connect AI agents safely to your local kubeconfig to inspect pods, events, CrashLoopBackOff logs, and cluster health.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "chrome-devtools",
+    "ai0006Url": "https://ai0006.com/mcp/chrome-devtools",
+    "name": "Chrome DevTools MCP",
+    "packageName": "chrome-devtools-mcp@latest",
+    "category": "Browser Debugging",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Official Chrome DevTools MCP server enabling agents to inspect console logs, network requests, DOM styles, and Core Web Vitals performance traces.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "obsidian",
+    "ai0006Url": "https://ai0006.com/mcp/obsidian",
+    "name": "Obsidian Vault MCP",
+    "packageName": "mcp-obsidian",
+    "category": "Knowledge Base",
+    "command": "npx",
+    "clients": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Read, search, and organize your local Obsidian Markdown vault directly from Claude, Cursor, or Cherry Studio.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "mongodb",
+    "ai0006Url": "https://ai0006.com/mcp/mongodb",
+    "name": "MongoDB MCP",
+    "packageName": "mongodb-mcp-server@latest",
+    "category": "Databases",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Official MongoDB MCP server for schema inspection, aggregation pipeline authoring, and safe read-only collection querying.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "jira",
+    "ai0006Url": "https://ai0006.com/mcp/jira",
+    "name": "Jira & Confluence MCP",
+    "packageName": "mcp-atlassian",
+    "category": "Project & Wiki",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Connect Jira issues and Confluence docs to your AI IDE—pull ticket acceptance criteria before coding and draft sprint updates automatically.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "tavily",
+    "ai0006Url": "https://ai0006.com/mcp/tavily",
+    "name": "Tavily AI Search MCP",
+    "packageName": "tavily-mcp@latest",
+    "category": "Web & Search",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf",
+      "Cherry Studio"
+    ],
+    "summary": "AI-native web search and extraction MCP built for LLM agents—returns clean markdown snippets and citations without HTML noise.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "browserbase",
+    "ai0006Url": "https://ai0006.com/mcp/browserbase",
+    "name": "Browserbase Cloud Browser MCP",
+    "packageName": "@browserbasehq/mcp-server-browserbase",
+    "category": "Browser Automation",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Managed cloud browser MCP for headless scraping, JS-rendered page inspection, and multi-session automation without local Chromium overhead.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "bigquery",
+    "ai0006Url": "https://ai0006.com/mcp/bigquery",
+    "name": "Google BigQuery MCP",
+    "packageName": "mcp-server-bigquery",
+    "category": "Data Warehouses",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Let AI agents inspect BigQuery dataset schemas, dry-run scan costs, and execute read-only analytical SQL queries naturally.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "snowflake",
+    "ai0006Url": "https://ai0006.com/mcp/snowflake",
+    "name": "Snowflake Data Warehouse MCP",
+    "packageName": "mcp-snowflake-server",
+    "category": "Data Warehouses",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Connect AI agents safely to Snowflake for schema discovery, read-only SQL authoring, and analytics debugging.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "grafana",
+    "ai0006Url": "https://ai0006.com/mcp/grafana",
+    "name": "Grafana Dashboards & Alerts MCP",
+    "packageName": "mcp-grafana",
+    "category": "Observability & Ops",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Query Grafana dashboards, Prometheus metrics, Loki logs, and firing alerts naturally during incident response.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "datadog",
+    "ai0006Url": "https://ai0006.com/mcp/datadog",
+    "name": "Datadog APM & Logs MCP",
+    "packageName": "@winor30/mcp-server-datadog",
+    "category": "Observability & Ops",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Fetch Datadog monitors, APM traces, and production logs directly inside Cursor or Claude Code to speed up root-cause fixes.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "google-maps",
+    "ai0006Url": "https://ai0006.com/mcp/google-maps",
+    "name": "Google Maps & Places MCP",
+    "packageName": "@modelcontextprotocol/server-google-maps",
+    "category": "Maps & Geo",
+    "command": "npx",
+    "clients": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor"
+    ],
+    "summary": "Official Google Maps MCP server for geocoding, places search, elevation, and multi-stop route/distance calculations.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "airbnb",
+    "ai0006Url": "https://ai0006.com/mcp/airbnb",
+    "name": "Airbnb Listings Search MCP",
+    "packageName": "@openbnb/mcp-server-airbnb",
+    "category": "Travel & Lifestyle",
+    "command": "npx",
+    "clients": [
+      "Claude Desktop",
+      "Cherry Studio",
+      "Cursor"
+    ],
+    "summary": "Zero-API-key MCP server for searching Airbnb listings by destination, dates, guest count, and price range for personal trip planning.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "discord",
+    "ai0006Url": "https://ai0006.com/mcp/discord",
+    "name": "Discord Community & Bot MCP",
+    "packageName": "mcp-discord",
+    "category": "Team & Community",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Connect AI agents to Discord servers to summarize support threads, triage community bug reports, and draft replies.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "google-drive",
+    "ai0006Url": "https://ai0006.com/mcp/google-drive",
+    "name": "Google Drive & Docs MCP",
+    "packageName": "@modelcontextprotocol/server-gdrive",
+    "category": "Workspace & Docs",
+    "command": "npx",
+    "clients": [
+      "Claude Desktop",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Search and read Google Docs, Sheets, and PDFs directly from Claude or Cursor without manual copy-pasting.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "gmail",
+    "ai0006Url": "https://ai0006.com/mcp/gmail",
+    "name": "Gmail Inbox Triage MCP",
+    "packageName": "@gongrzhe/server-gmail-autoauth-mcp",
+    "category": "Workspace & Email",
+    "command": "npx",
+    "clients": [
+      "Claude Desktop",
+      "Cherry Studio",
+      "Cursor"
+    ],
+    "summary": "Search Gmail threads, extract urgent action items, and compose draft replies for human review.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "google-calendar",
+    "ai0006Url": "https://ai0006.com/mcp/google-calendar",
+    "name": "Google Calendar Scheduling MCP",
+    "packageName": "@cocal/google-calendar-mcp",
+    "category": "Workspace & Calendar",
+    "command": "npx",
+    "clients": [
+      "Claude Desktop",
+      "Cherry Studio",
+      "Cursor"
+    ],
+    "summary": "Check calendar availability, find cross-timezone meeting slots, and audit weekly time allocation.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "gitlab",
+    "ai0006Url": "https://ai0006.com/mcp/gitlab",
+    "name": "GitLab MR & CI/CD MCP",
+    "packageName": "@modelcontextprotocol/server-gitlab",
+    "category": "Code & DevOps",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Connect Cursor or Claude Code to GitLab.com or self-hosted GitLab to review Merge Requests, issues, and CI logs.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "qdrant",
+    "ai0006Url": "https://ai0006.com/mcp/qdrant",
+    "name": "Qdrant Vector Search MCP",
+    "packageName": "mcp-server-qdrant",
+    "category": "Vector DB & RAG",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Official Qdrant MCP server giving coding agents persistent semantic memory and vector search over local or cloud collections.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "aws-docs",
+    "ai0006Url": "https://ai0006.com/mcp/aws-docs",
+    "name": "AWS Documentation & Cloud MCP",
+    "packageName": "awslabs.aws-documentation-mcp-server",
+    "category": "Cloud & Docs",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Official AWS Labs MCP server providing live, version-accurate AWS documentation, IAM syntax, and SDK examples with zero AWS credentials.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "youtube-transcript",
+    "ai0006Url": "https://ai0006.com/mcp/youtube-transcript",
+    "name": "YouTube Transcript & Summary MCP",
+    "packageName": "@sinco-lab/mcp-youtube-transcript",
+    "category": "Media & Research",
+    "command": "npx",
+    "clients": [
+      "Claude Desktop",
+      "Cherry Studio",
+      "Cursor"
+    ],
+    "summary": "Fetch timestamped YouTube video transcripts directly into Claude or Cherry Studio for fast technical summaries and study notes.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "prisma",
+    "ai0006Url": "https://ai0006.com/mcp/prisma",
+    "name": "Prisma ORM & Postgres MCP",
+    "packageName": "prisma",
+    "category": "Databases & ORM",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Official built-in Prisma MCP server for inspecting Prisma Postgres databases, schema migrations, and local dev workflows.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "drizzle-orm",
+    "ai0006Url": "https://ai0006.com/mcp/drizzle-orm",
+    "name": "Drizzle Studio & SQL MCP",
+    "packageName": "drizzle-mcp",
+    "category": "Databases & ORM",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Lightweight MCP server for Drizzle ORM codebases so coding agents verify live table columns and relations before writing queries.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "kafka",
+    "ai0006Url": "https://ai0006.com/mcp/kafka",
+    "name": "Apache Kafka & Redpanda MCP",
+    "packageName": "mcp-kafka",
+    "category": "Messaging & Streaming",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Inspect Apache Kafka or Redpanda topics, consumer group lag, and sample JSON messages directly from your IDE.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "elasticsearch",
+    "ai0006Url": "https://ai0006.com/mcp/elasticsearch",
+    "name": "Elasticsearch / OpenSearch MCP",
+    "packageName": "@elastic/mcp-server-elasticsearch",
+    "category": "Search & Logs",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Official Elasticsearch MCP server for inspecting index mappings, translating natural language into ES DSL queries, and checking cluster health.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "huggingface",
+    "ai0006Url": "https://ai0006.com/mcp/huggingface",
+    "name": "HuggingFace Hub & Models MCP",
+    "packageName": "@huggingface/mcp-server",
+    "category": "Open Models & Hub",
+    "command": "npx",
+    "clients": [
+      "Claude Desktop",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Official HuggingFace MCP server to search open-weight models, GGUF quantizations, datasets, and Spaces directly in chat.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "arxiv",
+    "ai0006Url": "https://ai0006.com/mcp/arxiv",
+    "name": "ArXiv Research Papers MCP",
+    "packageName": "arxiv-mcp-server",
+    "category": "Academic Research",
+    "command": "uvx",
+    "clients": [
+      "Claude Desktop",
+      "Cherry Studio",
+      "Cursor"
+    ],
+    "summary": "Search ArXiv preprints by topic, author, or ID, download full papers locally, and analyze real text with zero hallucinated citations.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "airtable",
+    "ai0006Url": "https://ai0006.com/mcp/airtable",
+    "name": "Airtable Base & CRM MCP",
+    "packageName": "airtable-mcp-server",
+    "category": "Productivity & CRM",
+    "command": "npx",
+    "clients": [
+      "Claude Desktop",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Read Airtable base schemas, filter records by formula, and update CRM or content-calendar rows cleanly from AI chat.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "duckdb",
+    "ai0006Url": "https://ai0006.com/mcp/duckdb",
+    "name": "DuckDB Local Analytics MCP",
+    "packageName": "mcp-server-duckdb",
+    "category": "Data & Analytics",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Query gigabytes of local Parquet, CSV, and JSON files with DuckDB SQL inside your AI assistant—100% offline and blazing fast.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "clickhouse",
+    "ai0006Url": "https://ai0006.com/mcp/clickhouse",
+    "name": "ClickHouse OLAP MCP",
+    "packageName": "@clickhouse/mcp-server",
+    "category": "Data & Analytics",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Query billion-row ClickHouse tables from Claude Code or Cursor using read-only SQL for instant funnel, latency, and log analytics.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "neon",
+    "ai0006Url": "https://ai0006.com/mcp/neon",
+    "name": "Neon Serverless Postgres MCP",
+    "packageName": "@neondatabase/mcp-server-neon",
+    "category": "Database & Backend",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Official Neon Postgres MCP for instant database branching, safe schema migration testing, and query plan tuning directly from your IDE.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "upstash",
+    "ai0006Url": "https://ai0006.com/mcp/upstash",
+    "name": "Upstash Redis & QStash MCP",
+    "packageName": "@upstash/mcp-server",
+    "category": "Database & Backend",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Manage Upstash Serverless Redis keys, rate-limit buckets, and QStash async webhook queues from your AI coding agent.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "pinecone",
+    "ai0006Url": "https://ai0006.com/mcp/pinecone",
+    "name": "Pinecone Vector Index MCP",
+    "packageName": "@pinecone-database/mcp",
+    "category": "AI & Search",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Official Pinecone MCP server to search vector namespaces, test metadata filters, and debug RAG retrieval accuracy in your IDE.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "posthog",
+    "ai0006Url": "https://ai0006.com/mcp/posthog",
+    "name": "PostHog Product Analytics MCP",
+    "packageName": "@posthog/mcp",
+    "category": "Observability & Growth",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Connect PostHog product analytics, conversion funnels, and feature flags so your coding agent ships fixes backed by real usage data.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "shopify",
+    "ai0006Url": "https://ai0006.com/mcp/shopify",
+    "name": "Shopify Dev & Storefront MCP",
+    "packageName": "@shopify/dev-mcp",
+    "category": "Commerce & Payments",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Official Shopify Dev MCP providing up-to-date Admin GraphQL schemas, Liquid references, and Polaris docs right inside your IDE.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "paypal",
+    "ai0006Url": "https://ai0006.com/mcp/paypal",
+    "name": "PayPal Commerce & Invoices MCP",
+    "packageName": "@paypal/mcp",
+    "category": "Commerce & Payments",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Official PayPal MCP toolkit for creating sandbox test orders, drafting invoices, and verifying subscription webhooks in development.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "twilio",
+    "ai0006Url": "https://ai0006.com/mcp/twilio",
+    "name": "Twilio SMS & Voice MCP",
+    "packageName": "@twilio-alpha/mcp",
+    "category": "Messaging & APIs",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Official Twilio MCP server for inspecting SMS delivery logs, debugging voice webhook errors, and testing OTP flows.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "turso",
+    "ai0006Url": "https://ai0006.com/mcp/turso",
+    "name": "Turso LibSQL Edge DB MCP",
+    "packageName": "mcp-turso-cloud",
+    "category": "Database & Backend",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Connect Claude Code or Cursor to Turso distributed LibSQL databases for instant schema inspection and read-only SQL checks.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "resend",
+    "ai0006Url": "https://ai0006.com/mcp/resend",
+    "name": "Resend Transactional Email MCP",
+    "packageName": "resend-mcp",
+    "category": "Messaging & APIs",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Official Resend MCP server to send test transactional emails, verify domain DNS/DKIM status, and debug React Email templates.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "algolia",
+    "ai0006Url": "https://ai0006.com/mcp/algolia",
+    "name": "Algolia InstantSearch MCP",
+    "packageName": "algolia-mcp",
+    "category": "AI & Search",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Inspect Algolia index settings, ranking rules, synonyms, and test search relevancy right inside Claude Code or Cursor.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "sanity",
+    "ai0006Url": "https://ai0006.com/mcp/sanity",
+    "name": "Sanity CMS Content Lake MCP",
+    "packageName": "@sanity/mcp-server",
+    "category": "Docs & Knowledge",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Official Sanity MCP server to run GROQ queries, inspect Content Lake schemas, and generate accurate Next.js TypeScript types.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "temporal",
+    "ai0006Url": "https://ai0006.com/mcp/temporal",
+    "name": "Temporal Workflow Debugging MCP",
+    "packageName": "temporal-mcp",
+    "category": "DevOps & Cloud",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Inspect Temporal workflow execution histories, pending activities, and non-determinism errors directly from your coding agent.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "opentelemetry",
+    "ai0006Url": "https://ai0006.com/mcp/opentelemetry",
+    "name": "OpenTelemetry Trace & Metrics MCP",
+    "packageName": "otel-mcp-server",
+    "category": "Observability & Growth",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Query OpenTelemetry trace spans and latency waterfalls from Jaeger/Tempo so your agent pinpoints slow DB or LLM calls fast.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "meilisearch",
+    "ai0006Url": "https://ai0006.com/mcp/meilisearch",
+    "name": "Meilisearch Instant Search MCP",
+    "packageName": "meilisearch-mcp",
+    "category": "AI & Search",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Official Meilisearch MCP server to tune typo tolerance, filterable attributes, and hybrid keyword+vector search locally.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "e2b",
+    "ai0006Url": "https://ai0006.com/mcp/e2b",
+    "name": "E2B Cloud Code Sandbox MCP",
+    "packageName": "@e2b/mcp-server",
+    "category": "DevOps & Cloud",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Official E2B Firecracker microVM MCP server—let AI agents run untrusted Python/JS code safely in 150ms cloud sandboxes.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "cloudflare-workers",
+    "ai0006Url": "https://ai0006.com/mcp/cloudflare-workers",
+    "name": "Cloudflare Workers Bindings & Logs MCP",
+    "packageName": "@cloudflare/mcp-server-cloudflare",
+    "category": "DevOps & Cloud",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Official Cloudflare Workers MCP server to inspect Worker tail logs, D1 SQLite tables, KV namespaces, and R2 buckets.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "grafana-loki",
+    "ai0006Url": "https://ai0006.com/mcp/grafana-loki",
+    "name": "Grafana Loki LogQL MCP",
+    "packageName": "grafana-loki-mcp",
+    "category": "Observability & Growth",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Query Grafana Loki logs with LogQL directly from your coding agent to isolate 502/504 tracebacks and slow endpoints.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "vllm-ray",
+    "ai0006Url": "https://ai0006.com/mcp/vllm-ray",
+    "name": "vLLM & Ray Serve Cluster MCP",
+    "packageName": "vllm-ray-mcp",
+    "category": "AI Infrastructure",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Inspect vLLM KV-cache utilization, TTFT/TPOT Prometheus metrics, and Ray Serve replica health during load tests.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "clickup",
+    "ai0006Url": "https://ai0006.com/mcp/clickup",
+    "name": "ClickUp Tasks & Docs MCP",
+    "packageName": "@clickup/mcp-server",
+    "category": "Productivity & Docs",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Connect ClickUp spaces, sprint tasks, and engineering docs so AI agents read specs and update ticket statuses.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "asana",
+    "ai0006Url": "https://ai0006.com/mcp/asana",
+    "name": "Asana Projects & Workflows MCP",
+    "packageName": "@asana/mcp-server",
+    "category": "Productivity & Docs",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Official Asana MCP server to inspect project milestones, task dependencies, comment threads, and create subtasks.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "zendesk",
+    "ai0006Url": "https://ai0006.com/mcp/zendesk",
+    "name": "Zendesk Support Tickets MCP",
+    "packageName": "zendesk-mcp-server",
+    "category": "Support & CRM",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cherry Studio"
+    ],
+    "summary": "Connect Zendesk ticket queues and Help Center articles to cluster recurring bug reports and draft support replies.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "hubspot",
+    "ai0006Url": "https://ai0006.com/mcp/hubspot",
+    "name": "HubSpot CRM & Deals MCP",
+    "packageName": "@hubspot/mcp-server",
+    "category": "Support & CRM",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cherry Studio"
+    ],
+    "summary": "Official HubSpot Private App MCP server to search CRM contacts, deal pipelines, engagement notes, and custom properties.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "fireflies",
+    "ai0006Url": "https://ai0006.com/mcp/fireflies",
+    "name": "Fireflies.ai Meeting Transcripts MCP",
+    "packageName": "fireflies-mcp-server",
+    "category": "Productivity & Docs",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Search Fireflies.ai meeting transcripts, speaker summaries, and action items to turn calls into specs and tickets.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "langfuse",
+    "ai0006Url": "https://ai0006.com/mcp/langfuse",
+    "name": "Langfuse Traces & Prompts MCP",
+    "packageName": "langfuse-mcp",
+    "category": "Observability & Growth",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Query Langfuse LLM traces, slow generations, prompt versions, and user scores directly inside your coding agent.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "n8n",
+    "ai0006Url": "https://ai0006.com/mcp/n8n",
+    "name": "n8n Workflow Automation MCP",
+    "packageName": "n8n-mcp",
+    "category": "DevOps & Cloud",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Inspect n8n node schemas, debug failed workflow executions, and scaffold valid workflow JSONs from your IDE.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "prometheus",
+    "ai0006Url": "https://ai0006.com/mcp/prometheus",
+    "name": "Prometheus & Alertmanager PromQL MCP",
+    "packageName": "prometheus-mcp-server",
+    "category": "Observability & Growth",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Run instant and range PromQL queries, inspect firing alerts, and check scrape targets from your coding agent.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "convex",
+    "ai0006Url": "https://ai0006.com/mcp/convex",
+    "name": "Convex Realtime Database MCP",
+    "packageName": "convex-mcp",
+    "category": "Database & Data",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Official Convex MCP server letting coding agents inspect table schemas, indexes, function logs, and dev data.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "apify",
+    "ai0006Url": "https://ai0006.com/mcp/apify",
+    "name": "Apify Actors & Web Scraping MCP",
+    "packageName": "@apify/actors-mcp-server",
+    "category": "AI & Search",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Official Apify MCP server to discover and run thousands of pre-built web scraping Actors and RAG datasets.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "weaviate",
+    "ai0006Url": "https://ai0006.com/mcp/weaviate",
+    "name": "Weaviate Hybrid Vector DB MCP",
+    "packageName": "mcp-server-weaviate",
+    "category": "AI & Search",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Connect to Weaviate collections to inspect schemas, tune hybrid BM25+vector `alpha`, and verify multi-tenant queries.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "milvus",
+    "ai0006Url": "https://ai0006.com/mcp/milvus",
+    "name": "Milvus / Zilliz Vector Search MCP",
+    "packageName": "milvus-mcp-server",
+    "category": "AI & Search",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Official Milvus & Zilliz Cloud MCP server to inspect collections, HNSW/IVF index status, and filtered vector searches.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "pagerduty",
+    "ai0006Url": "https://ai0006.com/mcp/pagerduty",
+    "name": "PagerDuty Incident & On-Call MCP",
+    "packageName": "pagerduty-mcp-server",
+    "category": "Observability & Growth",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cherry Studio"
+    ],
+    "summary": "Inspect active PagerDuty incidents, on-call schedules, and alert timelines to speed up SRE handoffs and triage.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "motherduck",
+    "ai0006Url": "https://ai0006.com/mcp/motherduck",
+    "name": "MotherDuck & DuckDB Cloud MCP",
+    "packageName": "mcp-server-motherduck",
+    "category": "Database & Data",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Connect to MotherDuck cloud and local hybrid DuckDB databases to inspect schemas and run read-only OLAP SQL.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "github-actions",
+    "ai0006Url": "https://ai0006.com/mcp/github-actions",
+    "name": "GitHub Actions CI/CD Logs MCP",
+    "packageName": "github-actions-mcp",
+    "category": "DevOps & Cloud",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Fetch failing GitHub Actions job logs, step timings, and matrix test failures straight into your coding agent.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "cloudflare-d1",
+    "ai0006Url": "https://ai0006.com/mcp/cloudflare-d1",
+    "name": "Cloudflare D1 Edge SQLite MCP",
+    "packageName": "cloudflare-d1-mcp",
+    "category": "Database & Data",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Inspect Cloudflare D1 edge SQLite schemas, Drizzle migration state, and `EXPLAIN QUERY PLAN` output.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "grafana-tempo",
+    "ai0006Url": "https://ai0006.com/mcp/grafana-tempo",
+    "name": "Grafana Tempo Distributed Tracing MCP",
+    "packageName": "grafana-tempo-mcp",
+    "category": "Observability & Growth",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Run TraceQL searches against Grafana Tempo to break down latency across API gateways, SQL queries, and LLM calls.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "dbt",
+    "ai0006Url": "https://ai0006.com/mcp/dbt",
+    "name": "dbt Core & Semantic Layer MCP",
+    "packageName": "dbt-mcp",
+    "category": "Database & Data",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Official dbt MCP server exposing model lineage, MetricFlow semantic definitions, schema tests, and compiled SQL.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "airflow",
+    "ai0006Url": "https://ai0006.com/mcp/airflow",
+    "name": "Apache Airflow DAGs & Runs MCP",
+    "packageName": "mcp-server-apache-airflow",
+    "category": "DevOps & Cloud",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Inspect Apache Airflow DAG runs, failing task instance logs, and upstream dependencies right from your IDE.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "prefect",
+    "ai0006Url": "https://ai0006.com/mcp/prefect",
+    "name": "Prefect Workflows & Flows MCP",
+    "packageName": "prefect-mcp-server",
+    "category": "DevOps & Cloud",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Cherry Studio"
+    ],
+    "summary": "Query Prefect Python flow runs, work pool health, and failing task tracebacks inside Cursor or Claude Code.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "atlassian-confluence",
+    "ai0006Url": "https://ai0006.com/mcp/atlassian-confluence",
+    "name": "Atlassian Confluence Docs & Specs MCP",
+    "packageName": "mcp-atlassian",
+    "category": "Productivity & Docs",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Search Atlassian Confluence RFCs, architecture decision records, and SRE runbooks directly from your coding agent.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "netlify",
+    "ai0006Url": "https://ai0006.com/mcp/netlify",
+    "name": "Netlify MCP",
+    "packageName": "@netlify/mcp",
+    "category": "Cloud & Deploy",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Netlify MCP server to inspect deploy logs, manage environment variables, trigger preview builds, and debug Edge Functions.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "render",
+    "ai0006Url": "https://ai0006.com/mcp/render",
+    "name": "Render MCP",
+    "packageName": "@render-inc/mcp-server",
+    "category": "Cloud & Deploy",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Connect AI agents to Render to query service metrics, inspect live runtime logs, and check Postgres & worker deploy status.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "railway",
+    "ai0006Url": "https://ai0006.com/mcp/railway",
+    "name": "Railway MCP",
+    "packageName": "@railway/mcp-server",
+    "category": "Cloud & Deploy",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Railway MCP server enabling agents to inspect project services, tail deploy logs, and manage environment variables.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "planetscale",
+    "ai0006Url": "https://ai0006.com/mcp/planetscale",
+    "name": "PlanetScale MCP",
+    "packageName": "@planetscale/mcp-server",
+    "category": "Databases & Analytics",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Inspect PlanetScale database branches, Schema Deploy Requests, and query insights directly from Claude Code or Cursor.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "axiom",
+    "ai0006Url": "https://ai0006.com/mcp/axiom",
+    "name": "Axiom MCP",
+    "packageName": "@axiomhq/mcp-server",
+    "category": "Observability & Ops",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Query Axiom datasets and OpenTelemetry event streams using APL directly inside Cursor and Claude Code.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "launchdarkly",
+    "ai0006Url": "https://ai0006.com/mcp/launchdarkly",
+    "name": "LaunchDarkly MCP",
+    "packageName": "@launchdarkly/mcp-server",
+    "category": "DevOps & Releases",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Inspect LaunchDarkly feature flags, clean up stale flag branches in code, and verify targeting rules from your IDE.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "buildkite",
+    "ai0006Url": "https://ai0006.com/mcp/buildkite",
+    "name": "Buildkite MCP",
+    "packageName": "@buildkite/mcp-server",
+    "category": "DevOps & Releases",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Fetch Buildkite pipeline status, failed job logs, and test annotations directly inside Claude Code or Cursor.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "doppler",
+    "ai0006Url": "https://ai0006.com/mcp/doppler",
+    "name": "Doppler MCP",
+    "packageName": "@dopplerhq/mcp-server",
+    "category": "Security & Secrets",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Audit Doppler project config keys and compare missing environment variables across dev, staging, and prod safely.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "fly-io",
+    "ai0006Url": "https://ai0006.com/mcp/fly-io",
+    "name": "Fly.io MCP",
+    "packageName": "@flydotio/mcp-server",
+    "category": "Cloud & Deploy",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Inspect Fly.io Machines, tail multi-region logs, audit `fly.toml` health checks, and troubleshoot persistent volumes directly from your IDE.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "tailscale",
+    "ai0006Url": "https://ai0006.com/mcp/tailscale",
+    "name": "Tailscale MCP",
+    "packageName": "@tailscale/mcp-server",
+    "category": "Networking & Security",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Query Tailscale Tailnet devices, inspect MagicDNS hostnames, and validate ACL policy rules from Claude Code or Cursor.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "vault-hashicorp",
+    "ai0006Url": "https://ai0006.com/mcp/vault-hashicorp",
+    "name": "HashiCorp Vault MCP",
+    "packageName": "@hashicorp/vault-mcp-server",
+    "category": "Security & Secrets",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Inspect HashiCorp Vault KV metadata paths, token TTLs, and policy capabilities safely without dumping production secret values.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "infisical",
+    "ai0006Url": "https://ai0006.com/mcp/infisical",
+    "name": "Infisical MCP",
+    "packageName": "@infisical/mcp-server",
+    "category": "Security & Secrets",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Connect AI agents to open-source Infisical to verify environment variable completeness across dev/staging/prod and inspect secret audit logs.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "argo-cd",
+    "ai0006Url": "https://ai0006.com/mcp/argo-cd",
+    "name": "Argo CD MCP",
+    "packageName": "@argocd/mcp-server",
+    "category": "Cloud & Deploy",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Inspect Kubernetes GitOps app sync states, OutOfSync resource diffs, and unhealthy Pods directly inside Claude Code or Cursor.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "checkly",
+    "ai0006Url": "https://ai0006.com/mcp/checkly",
+    "name": "Checkly MCP",
+    "packageName": "@checkly/mcp-server",
+    "category": "Observability & Ops",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Query Checkly API checks and Playwright browser monitors to inspect regional failures, trace waterfalls, and latency regressions.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "inngest",
+    "ai0006Url": "https://ai0006.com/mcp/inngest",
+    "name": "Inngest MCP",
+    "packageName": "@inngest/mcp-server",
+    "category": "AI Agents & Queues",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Inspect Inngest durable `step.run` executions, failed step tracebacks, and event payloads directly from Claude Code or Cursor.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "trigger-dev",
+    "ai0006Url": "https://ai0006.com/mcp/trigger-dev",
+    "name": "Trigger.dev MCP",
+    "packageName": "@trigger.dev/mcp",
+    "category": "AI Agents & Queues",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Trigger.dev MCP server to trigger dev background tasks, inspect long-running AI job logs, and debug task retries in your IDE.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "terraform-registry",
+    "ai0006Url": "https://ai0006.com/mcp/terraform-registry",
+    "name": "Terraform Registry & IaC MCP",
+    "packageName": "@hashicorp/terraform-mcp-server",
+    "category": "Cloud & IaC",
+    "command": "docker",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official HashiCorp Terraform MCP server giving coding agents live access to provider schemas, registry modules, and deprecation warnings.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "mixpanel",
+    "ai0006Url": "https://ai0006.com/mcp/mixpanel",
+    "name": "Mixpanel Analytics MCP",
+    "packageName": "@mixpanel/mcp-server@latest",
+    "category": "Product Analytics",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Query Mixpanel funnels, retention cohorts, segmentation breakdowns, and event schemas directly from your AI assistant.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "amplitude",
+    "ai0006Url": "https://ai0006.com/mcp/amplitude",
+    "name": "Amplitude Product Analytics MCP",
+    "packageName": "amplitude-mcp-server@latest",
+    "category": "Product Analytics",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Connect Amplitude event taxonomies, cohort charts, and experiment metrics directly inside Claude Code or Cursor.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "hubspot-crm",
+    "ai0006Url": "https://ai0006.com/mcp/hubspot-crm",
+    "name": "HubSpot CRM MCP",
+    "packageName": "@hubspot/mcp-server@latest",
+    "category": "CRM & Sales",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Official HubSpot CRM MCP server for searching contacts, companies, deal pipelines, and engagement notes.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "metabase",
+    "ai0006Url": "https://ai0006.com/mcp/metabase",
+    "name": "Metabase BI & SQL MCP",
+    "packageName": "metabase-mcp-server@latest",
+    "category": "BI & Analytics",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Let AI browse Metabase dashboards, table metadata, and saved SQL questions to write and debug BI queries.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "intercom",
+    "ai0006Url": "https://ai0006.com/mcp/intercom",
+    "name": "Intercom Support & Inbox MCP",
+    "packageName": "intercom-mcp-server@latest",
+    "category": "Customer Support",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Connect Intercom conversations, Help Center articles, and user tags to cluster support tickets and draft docs.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "freshdesk",
+    "ai0006Url": "https://ai0006.com/mcp/freshdesk",
+    "name": "Freshdesk Ticketing MCP",
+    "packageName": "freshdesk-mcp@latest",
+    "category": "Customer Support",
+    "command": "uvx",
+    "clients": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Search Freshdesk ticket queues, SLA-at-risk issues, and customer histories via MCP for faster engineering triage.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "circleci",
+    "ai0006Url": "https://ai0006.com/mcp/circleci",
+    "name": "CircleCI Pipeline & Logs MCP",
+    "packageName": "@circleci/mcp-server-circleci@latest",
+    "category": "CI/CD & DevOps",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Windsurf",
+      "Claude Desktop"
+    ],
+    "summary": "Official CircleCI MCP server letting coding agents fetch failed build logs, pinpoint flaky tests, and rerun workflows.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "pipedrive-crm",
+    "ai0006Url": "https://ai0006.com/mcp/pipedrive-crm",
+    "name": "Pipedrive Sales CRM MCP",
+    "packageName": "pipedrive-mcp-server@latest",
+    "category": "CRM & Sales",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Connect Pipedrive deals, pipelines, contacts, and activities to summarize forecasts and draft sales follow-ups.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "monday-com",
+    "ai0006Url": "https://ai0006.com/mcp/monday-com",
+    "name": "Monday.com Work OS MCP",
+    "packageName": "@mondaydotcomorg/monday-mcp@latest",
+    "category": "Project Management",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Official Monday.com MCP server for reading and updating boards, status columns, timelines, and project blockers.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "asana-tasks",
+    "ai0006Url": "https://ai0006.com/mcp/asana-tasks",
+    "name": "Asana Tasks & Projects MCP",
+    "packageName": "asana-mcp-server@latest",
+    "category": "Project Management",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Connect Asana tasks, subtasks, milestones, and comment threads directly inside Cursor, Windsurf, or Claude Code.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "clickup-workspace",
+    "ai0006Url": "https://ai0006.com/mcp/clickup-workspace",
+    "name": "ClickUp Workspace MCP",
+    "packageName": "@hauptsache.net/clickup-mcp@latest",
+    "category": "Project Management",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Integrate ClickUp spaces, lists, custom fields, and Docs to break down sprints and summarize delivery progress.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "shortcut-pm",
+    "ai0006Url": "https://ai0006.com/mcp/shortcut-pm",
+    "name": "Shortcut Engineering Stories MCP",
+    "packageName": "@shortcut/mcp@latest",
+    "category": "Project Management",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Shortcut MCP server built for agile engineering teams to query stories, epics, iterations, and linked branches.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "webflow-cms",
+    "ai0006Url": "https://ai0006.com/mcp/webflow-cms",
+    "name": "Webflow Sites & CMS MCP",
+    "packageName": "webflow-mcp-server@latest",
+    "category": "CMS & Publishing",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Manage Webflow sites, CMS collections, and localized fields via MCP for bulk SEO audits and structured publishing.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "contentful-cms",
+    "ai0006Url": "https://ai0006.com/mcp/contentful-cms",
+    "name": "Contentful Headless CMS MCP",
+    "packageName": "@ivotoby/contentful-management-mcp@latest",
+    "category": "CMS & Publishing",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Inspect Contentful content types, entries, and environments via MCP so coding agents align with live CMS schemas.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "sanity-studio",
+    "ai0006Url": "https://ai0006.com/mcp/sanity-studio",
+    "name": "Sanity CMS & GROQ MCP",
+    "packageName": "@sanity/mcp-server@latest",
+    "category": "CMS & Publishing",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Sanity MCP server for inspecting document schemas, testing GROQ queries, and managing draft documents.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "google-analytics-ga4",
+    "ai0006Url": "https://ai0006.com/mcp/google-analytics-ga4",
+    "name": "Google Analytics 4 (GA4) MCP",
+    "packageName": "@google-analytics/mcp-server@latest",
+    "category": "Analytics & SEO",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Connect Google Analytics 4 traffic, landing-page engagement, and conversion funnels directly to Claude Code and Cursor.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "google-search-console",
+    "ai0006Url": "https://ai0006.com/mcp/google-search-console",
+    "name": "Google Search Console MCP",
+    "packageName": "mcp-server-gsc@latest",
+    "category": "Analytics & SEO",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Query Google Search Console impressions, CTR, rankings, and URL indexing status directly from AI coding agents.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "ahrefs-seo",
+    "ai0006Url": "https://ai0006.com/mcp/ahrefs-seo",
+    "name": "Ahrefs SEO & Backlinks MCP",
+    "packageName": "@ahrefs/mcp-server@latest",
+    "category": "Analytics & SEO",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Query Ahrefs backlinks, referring domains, competitor top pages, and keyword difficulty directly inside your IDE.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "semrush-seo",
+    "ai0006Url": "https://ai0006.com/mcp/semrush-seo",
+    "name": "Semrush Keyword & SERP MCP",
+    "packageName": "semrush-mcp-server@latest",
+    "category": "Analytics & SEO",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Access Semrush keyword intent, regional search volume, and organic domain gap reports directly inside AI workflows.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "shopify-admin",
+    "ai0006Url": "https://ai0006.com/mcp/shopify-admin",
+    "name": "Shopify Admin GraphQL MCP",
+    "packageName": "shopify-admin-mcp@latest",
+    "category": "E-Commerce & Ops",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Connect to the Shopify Admin GraphQL API to inspect products, variants, inventory levels, orders, and metafields.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "woocommerce-rest",
+    "ai0006Url": "https://ai0006.com/mcp/woocommerce-rest",
+    "name": "WooCommerce REST API MCP",
+    "packageName": "woocommerce-mcp-server@latest",
+    "category": "E-Commerce & Ops",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Integrate WordPress WooCommerce REST v3 endpoints for catalog audits, order status tracking, and store ops.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "klaviyo-marketing",
+    "ai0006Url": "https://ai0006.com/mcp/klaviyo-marketing",
+    "name": "Klaviyo Email & Flows MCP",
+    "packageName": "@klaviyo/mcp-server@latest",
+    "category": "Marketing Automation",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Inspect Klaviyo audience segments, behavioral metrics, and automated email/SMS flow performance via MCP.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "mailchimp-campaigns",
+    "ai0006Url": "https://ai0006.com/mcp/mailchimp-campaigns",
+    "name": "Mailchimp Campaigns & Audiences MCP",
+    "packageName": "mailchimp-mcp-server@latest",
+    "category": "Marketing Automation",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Connect to the Mailchimp Marketing API to inspect audience growth, A/B campaign metrics, and email templates.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "notion-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/notion-mcp",
+    "name": "Notion MCP Server",
+    "packageName": "@notionhq/notion-mcp-server",
+    "category": "Knowledge Base & Docs",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Complete Notion MCP Server setup guide with 3-client mcp.json switcher (Claude Code, Cursor, Claude Desktop), token permissions, and 404/401 troubleshooting.",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "playwright-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/playwright-mcp",
+    "name": "Playwright MCP Server",
+    "packageName": "@playwright/mcp@latest",
+    "category": "Browser Automation & QA",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Official Microsoft Playwright MCP setup guide with 3-client mcp.json switcher, optional env vars, headless Linux tips, and ENOENT troubleshooting.",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "claude-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/claude-mcp",
+    "name": "Claude MCP (Claude Code & Desktop Hub)",
+    "packageName": "@modelcontextprotocol/server-filesystem",
+    "category": "Claude MCP Core Setup",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Unified Claude MCP setup guide covering Claude Code (`.mcp.json`), Claude Desktop (`claude_desktop_config.json`), and Cursor with one-click copy and troubleshooting.",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "github-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/github-mcp",
+    "name": "GitHub MCP Server",
+    "packageName": "@modelcontextprotocol/server-github",
+    "category": "Git, Issues & PR Review",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "GitHub MCP Server setup guide with 3-client mcp.json switcher, Fine-grained PAT permissions table, and 403/401 error troubleshooting.",
+    "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "azure-devops-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/azure-devops-mcp",
+    "name": "Azure DevOps MCP Server",
+    "packageName": "@azure-devops/mcp",
+    "category": "DevOps & Work Items",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Interactive Azure DevOps MCP config generator for Claude Code, Cursor, and Claude Desktop with in-memory env fields, TF400813 fixes, and Windows ENOENT support.",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "slug": "sequential-thinking-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/sequential-thinking-mcp",
+    "name": "Sequential Thinking MCP Server",
+    "packageName": "@modelcontextprotocol/server-sequential-thinking",
+    "category": "Reasoning & Planning",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Official Sequential Thinking MCP interactive configurator for Claude Code, Cursor, and Claude Desktop—zero API key needed, with stdio log fixes.",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "slug": "pexels-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/pexels-mcp",
+    "name": "Pexels MCP Server",
+    "packageName": "pexels-mcp-server",
+    "category": "Stock Media & Visuals",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Interactive Pexels MCP config generator for Claude Code, Cursor, and Claude Desktop with in-memory `PEXELS_API_KEY` builder, 429 quota tips, and Windows fix.",
+    "updatedAt": "2026-12-26"
+  },
+  {
+    "slug": "nextjs-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/nextjs-mcp",
+    "name": "Next.js DevTools MCP",
+    "packageName": "next-devtools-mcp@latest",
+    "category": "Developer & Framework Tools",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "VS Code",
+      "Claude Desktop"
+    ],
+    "summary": "Official Vercel Next.js DevTools MCP connector exposing runtime diagnostics, route context, and Next.js debugging helpers directly to coding agents.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "pixellab-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/pixellab-mcp",
+    "name": "PixelLab Forge MCP",
+    "packageName": "pixellab-forge-mcp",
+    "category": "Creative & Game Assets",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "MCP bridge to PixelLab for generating pixel-art game sprites, tilesets, character poses, and animations directly from coding agents.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "atlassian-rovo",
+    "ai0006Url": "https://ai0006.com/mcp/atlassian-rovo",
+    "name": "Atlassian Rovo MCP",
+    "packageName": "mcp-remote",
+    "category": "Enterprise & Project Management",
+    "command": "npx",
+    "clients": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor",
+      "VS Code"
+    ],
+    "summary": "Official Atlassian remote MCP gateway connecting Jira, Confluence, Jira Service Management, and Teamwork Graph context to AI assistants via OAuth.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "splunk-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/splunk-mcp",
+    "name": "Splunk MCP (@savvagent)",
+    "packageName": "@savvagent/mcp-splunk",
+    "category": "Observability & Logs",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Community MCP server enabling AI agents to run SPL log searches, trace service errors, and inspect Splunk health indicators.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "fathom-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/fathom-mcp",
+    "name": "Fathom Meeting Intelligence MCP",
+    "packageName": "mcp-fathom-server",
+    "category": "Productivity & Meetings",
+    "command": "node",
+    "clients": [
+      "Claude Desktop",
+      "Cursor",
+      "Claude Code"
+    ],
+    "summary": "Open-source MCP server exposing Fathom meeting transcripts, action items, and summaries so agents can search team decisions locally.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "google-search-console-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/google-search-console-mcp",
+    "name": "Google Search Console MCP",
+    "packageName": "mcp-server-gsc",
+    "category": "SEO & Analytics",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Open-source MCP server for querying Google Search Console analytics, queries, CTR gaps, and page indexing performance via natural language.",
+    "updatedAt": "2026-12-30"
+  }
+]
