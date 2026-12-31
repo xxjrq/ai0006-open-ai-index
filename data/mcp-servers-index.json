@@ -2209,5 +2209,232 @@
     ],
     "summary": "Official Claude Code CLI MCP workflows—both connecting external MCP servers via `claude mcp add` and exposing Claude Code tools to MCP hosts via `claude mcp serve`.",
     "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "godot-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/godot-mcp",
+    "name": "Godot Engine MCP",
+    "packageName": "@coding-solo/godot-mcp",
+    "category": "Game Dev & 3D",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Community MCP server (@coding-solo/godot-mcp) enabling AI assistants to launch Godot projects, run scenes, inspect debug output, and automate GDScript workflows.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "mux-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/mux-mcp",
+    "name": "Mux Video MCP",
+    "packageName": "@mux/mcp",
+    "category": "Media & Video",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Mux MCP server (@mux/mcp, from muxinc/mux-ts) giving coding agents live access to Mux Video & Data APIs and up-to-date documentation.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "higgsfield-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/higgsfield-mcp",
+    "name": "Higgsfield MCP",
+    "packageName": null,
+    "category": "Media & Video",
+    "command": null,
+    "clients": [
+      "Claude Desktop",
+      "Cursor"
+    ],
+    "summary": "Integration guide stub for Higgsfield MCP workflows. No official public npm package was verified via registry lookup—refer strictly to official higgsfield.ai docs before connecting credentials.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "yahoo-mail-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/yahoo-mail-mcp",
+    "name": "Yahoo Mail MCP (Community)",
+    "packageName": null,
+    "category": "Communication",
+    "command": "node",
+    "clients": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor"
+    ],
+    "summary": "Community source-build MCP integration (jtokib/yahoo-mail-mcp-server) connecting AI assistants to Yahoo Mail over IMAP/SMTP using dedicated App Passwords.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "blockbench-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/blockbench-mcp",
+    "name": "Blockbench MCP Plugin",
+    "packageName": null,
+    "category": "Game Dev & 3D",
+    "command": null,
+    "clients": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor"
+    ],
+    "summary": "Open-source Blockbench desktop plugin and MCP bridge (jasonjgardner/blockbench-mcp-plugin) allowing AI agents to inspect and modify low-poly 3D models and textures.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "astro-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/astro-mcp",
+    "name": "Astro Dev MCP (Community)",
+    "packageName": null,
+    "category": "Web Frameworks",
+    "command": null,
+    "clients": [
+      "Cursor",
+      "Claude Code",
+      "Windsurf"
+    ],
+    "summary": "Community Astro framework integration (morinokami/astro-mcp) exposing project routes, config, and dev context to local AI coding assistants during development.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "framer-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/framer-mcp",
+    "name": "Framer CMS MCP (Sprites Remote)",
+    "packageName": null,
+    "category": "Design & UI",
+    "command": null,
+    "clients": [
+      "Claude Desktop",
+      "Cursor",
+      "Claude Code"
+    ],
+    "summary": "Third-party managed remote HTTP MCP endpoint (`https://mcp.sprites.ai/mcp`) enabling AI clients to interact with Framer CMS collections via OAuth. Verify third-party permissions carefully.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "copilotkit-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/copilotkit-mcp",
+    "name": "CopilotKit Open MCP Client",
+    "packageName": null,
+    "category": "Agent Frameworks",
+    "command": null,
+    "clients": [
+      "Custom Next.js Apps",
+      "React"
+    ],
+    "summary": "Official open-source CopilotKit MCP client template (`CopilotKit/open-mcp-client`) showing how to wire external MCP servers directly into React and Next.js agent UIs.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "excalidraw-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/excalidraw-mcp",
+    "name": "Excalidraw Official MCP",
+    "packageName": "excalidraw-mcp",
+    "category": "Design & UI",
+    "command": null,
+    "clients": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor",
+      "Windsurf"
+    ],
+    "summary": "Official Excalidraw MCP app (`excalidraw/excalidraw-mcp` + live remote endpoint `https://mcp.excalidraw.com/mcp`) streaming clean hand-drawn architecture diagrams directly from prompts.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "google-ads-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/google-ads-mcp",
+    "name": "Google Ads Official MCP",
+    "packageName": "google-ads-mcp",
+    "category": "Marketing & Analytics",
+    "command": null,
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Official Google Ads MCP repository (`googleads/google-ads-mcp`, 1.3K+ stars) letting AI assistants run GAQL queries and audit campaign performance read-only.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "davinci-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/davinci-mcp",
+    "name": "DaVinci Resolve MCP (Community)",
+    "packageName": null,
+    "category": "Media & Video",
+    "command": "python",
+    "clients": [
+      "Claude Desktop",
+      "Claude Code",
+      "Cursor"
+    ],
+    "summary": "Popular community MCP server (`samuelgursky/davinci-resolve-mcp`, 5K+ stars) bridging AI assistants to DaVinci Resolve timelines, media pools, and markers via scripting API.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "unity-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/unity-mcp",
+    "name": "Unity Engine MCP",
+    "packageName": "unity-mcp-cli",
+    "category": "Game Dev & 3D",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Unity MCP CLI and editor bridge (`unity-mcp-cli`, from `IvanMurzak/Unity-MCP`, 4.9K+ stars; see also `CoplayDev/unity-mcp`) enabling C# scripting, scene inspection, and EditMode/PlayMode tests.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "lottiefiles-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/lottiefiles-mcp",
+    "name": "LottieFiles Creator MCP",
+    "packageName": "@lottiefiles/creator-mcp",
+    "category": "Design & UI",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Official LottieFiles npm package (`@lottiefiles/creator-mcp`) connecting AI coding agents to structured Lottie animation layers, keyframes, and `.json`/`.dotLottie` exports.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "monarch-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/monarch-mcp",
+    "name": "Monarch Money MCP (Community)",
+    "packageName": null,
+    "category": "Finance & Ops",
+    "command": "python",
+    "clients": [
+      "Claude Desktop",
+      "Claude Code"
+    ],
+    "summary": "Community MCP connectors (`jamiew/monarch-mcp` / `keithah/monarchmoney-ts-mcp`) letting users inspect personal Monarch Money budgets, net worth, and transactions locally.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "todoist-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/todoist-mcp",
+    "name": "Todoist Official MCP",
+    "packageName": "@doist/todoist-mcp",
+    "category": "Productivity",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Doist Todoist MCP server (`@doist/todoist-mcp` v14+ on npm and live OAuth remote endpoint `https://ai.todoist.net/mcp`) for creating, querying, and completing tasks safely.",
+    "updatedAt": "2026-12-31"
   }
 ]

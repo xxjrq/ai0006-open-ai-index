@@ -10274,5 +10274,850 @@
         "secondaryMetrics": []
       }
     ]
+  },
+  {
+    "slug": "huggingface-trending",
+    "domain": "open-source",
+    "domainLabel": "Open Source",
+    "title": "2026 Hugging Face Trending AI Models Leaderboard",
+    "shortTitle": "HF Trending",
+    "subtitle": "Live top trending open-weight models and pipelines ranked by Hugging Face community momentum",
+    "description": "Daily-synced leaderboard of the fastest-rising open-source models on Hugging Face, including downloads, likes, pipeline tasks, and frameworks.",
+    "metricLabel": "Downloads",
+    "methodology": "Synced directly from the public Hugging Face Hub API sorted descending by trendingScore.",
+    "latestDate": "2026-12-31",
+    "sourceName": "Hugging Face Hub API",
+    "sourceUrls": [
+      "https://huggingface.co/models?sort=trending"
+    ],
+    "ai0006Url": "https://ai0006.com/rankings/huggingface-trending",
+    "itemCount": 25,
+    "items": [
+      {
+        "rank": 1,
+        "id": "telegrammessenger-tinyasr",
+        "name": "TelegramMessenger/TinyASR",
+        "provider": "TelegramMessenger",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 0,
+        "scoreDisplay": "0",
+        "summary": "automatic-speech-recognition · tinyasr · 3,083 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/TelegramMessenger/TinyASR",
+        "repo": "TelegramMessenger/TinyASR",
+        "tags": [
+          "automatic-speech-recognition",
+          "tinyasr"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "3083"
+          },
+          {
+            "label": "Task",
+            "value": "automatic-speech-recognition"
+          },
+          {
+            "label": "Library",
+            "value": "tinyasr"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "fermionresearch-neutrino-2",
+        "name": "FermionResearch/Neutrino-2",
+        "provider": "FermionResearch",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 19361,
+        "scoreDisplay": "19,361",
+        "summary": "text-generation · transformers · 1,167 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/FermionResearch/Neutrino-2",
+        "repo": "FermionResearch/Neutrino-2",
+        "tags": [
+          "text-generation",
+          "transformers"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "1167"
+          },
+          {
+            "label": "Task",
+            "value": "text-generation"
+          },
+          {
+            "label": "Library",
+            "value": "transformers"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "openbmb-minicpm-o-5-5",
+        "name": "openbmb/MiniCPM-o-5_5",
+        "provider": "openbmb",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 702,
+        "scoreDisplay": "702",
+        "summary": "any-to-any · transformers · 731 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+        "repo": "openbmb/MiniCPM-o-5_5",
+        "tags": [
+          "any-to-any",
+          "transformers"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "731"
+          },
+          {
+            "label": "Task",
+            "value": "any-to-any"
+          },
+          {
+            "label": "Library",
+            "value": "transformers"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "id": "zai-org-glm-5-4",
+        "name": "zai-org/GLM-5.4",
+        "provider": "zai-org",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 23342,
+        "scoreDisplay": "23,342",
+        "summary": "text-generation · transformers · 1,425 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/zai-org/GLM-5.4",
+        "repo": "zai-org/GLM-5.4",
+        "tags": [
+          "text-generation",
+          "transformers"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "1425"
+          },
+          {
+            "label": "Task",
+            "value": "text-generation"
+          },
+          {
+            "label": "Library",
+            "value": "transformers"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "id": "qwen-qwen4-35b-a3b",
+        "name": "Qwen/Qwen4-35B-A3B",
+        "provider": "Qwen",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 620206,
+        "scoreDisplay": "620,206",
+        "summary": "image-text-to-text · transformers · 12,489 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "repo": "Qwen/Qwen4-35B-A3B",
+        "tags": [
+          "image-text-to-text",
+          "transformers"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "12489"
+          },
+          {
+            "label": "Task",
+            "value": "image-text-to-text"
+          },
+          {
+            "label": "Library",
+            "value": "transformers"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "id": "meta-models-muse-glimmer-1-5-30b",
+        "name": "meta-models/Muse-Glimmer-1.5-30B",
+        "provider": "meta-models",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 106653,
+        "scoreDisplay": "106,653",
+        "summary": "image-text-to-text · transformers · 2,532 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+        "repo": "meta-models/Muse-Glimmer-1.5-30B",
+        "tags": [
+          "image-text-to-text",
+          "transformers"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "2532"
+          },
+          {
+            "label": "Task",
+            "value": "image-text-to-text"
+          },
+          {
+            "label": "Library",
+            "value": "transformers"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "id": "sand-ai-magi-2",
+        "name": "sand-ai/MAGI-2",
+        "provider": "sand-ai",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 1113,
+        "scoreDisplay": "1,113",
+        "summary": "text-to-video · magi-2 · 624 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/sand-ai/MAGI-2",
+        "repo": "sand-ai/MAGI-2",
+        "tags": [
+          "text-to-video",
+          "magi-2"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "624"
+          },
+          {
+            "label": "Task",
+            "value": "text-to-video"
+          },
+          {
+            "label": "Library",
+            "value": "magi-2"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "id": "neuphonic-neutts-mini-1",
+        "name": "neuphonic/neutts-mini-1",
+        "provider": "neuphonic",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 19390,
+        "scoreDisplay": "19,390",
+        "summary": "text-to-speech · transformers · 918 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/neuphonic/neutts-mini-1",
+        "repo": "neuphonic/neutts-mini-1",
+        "tags": [
+          "text-to-speech",
+          "transformers"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "918"
+          },
+          {
+            "label": "Task",
+            "value": "text-to-speech"
+          },
+          {
+            "label": "Library",
+            "value": "transformers"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "id": "mistralai-nemochonk-nano-95b-a7b-preview",
+        "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "provider": "mistralai",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 60383,
+        "scoreDisplay": "60,383",
+        "summary": "image-text-to-text · transformers · 3,258 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "repo": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "tags": [
+          "image-text-to-text",
+          "transformers"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "3258"
+          },
+          {
+            "label": "Task",
+            "value": "image-text-to-text"
+          },
+          {
+            "label": "Library",
+            "value": "transformers"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "id": "tencent-hy4-1-flash",
+        "name": "tencent/Hy4.1-flash",
+        "provider": "tencent",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 10681,
+        "scoreDisplay": "10,681",
+        "summary": "image-text-to-text · transformers · 739 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/tencent/Hy4.1-flash",
+        "repo": "tencent/Hy4.1-flash",
+        "tags": [
+          "image-text-to-text",
+          "transformers"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "739"
+          },
+          {
+            "label": "Task",
+            "value": "image-text-to-text"
+          },
+          {
+            "label": "Library",
+            "value": "transformers"
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "id": "inclusionai-ling-3-3-flash",
+        "name": "inclusionAI/Ling-3.3-flash",
+        "provider": "inclusionAI",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 6402,
+        "scoreDisplay": "6,402",
+        "summary": "image-text-to-text · transformers · 644 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+        "repo": "inclusionAI/Ling-3.3-flash",
+        "tags": [
+          "image-text-to-text",
+          "transformers"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "644"
+          },
+          {
+            "label": "Task",
+            "value": "image-text-to-text"
+          },
+          {
+            "label": "Library",
+            "value": "transformers"
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "id": "deepseek-ai-deepseek-v4-1-flash-1214",
+        "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "provider": "deepseek-ai",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 268634,
+        "scoreDisplay": "268,634",
+        "summary": "image-text-to-text · transformers · 5,664 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "repo": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "tags": [
+          "image-text-to-text",
+          "transformers"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "5664"
+          },
+          {
+            "label": "Task",
+            "value": "image-text-to-text"
+          },
+          {
+            "label": "Library",
+            "value": "transformers"
+          }
+        ]
+      },
+      {
+        "rank": 13,
+        "id": "unsloth-qwen4-35b-a3b-gguf",
+        "name": "unsloth/Qwen4-35B-A3B-GGUF",
+        "provider": "unsloth",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 50615288,
+        "scoreDisplay": "50.6M",
+        "summary": "image-text-to-text · transformers · 5,371 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+        "tags": [
+          "image-text-to-text",
+          "transformers"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "5371"
+          },
+          {
+            "label": "Task",
+            "value": "image-text-to-text"
+          },
+          {
+            "label": "Library",
+            "value": "transformers"
+          }
+        ]
+      },
+      {
+        "rank": 14,
+        "id": "lightricks-ltx-2-5",
+        "name": "Lightricks/LTX-2.5",
+        "provider": "Lightricks",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 3930808,
+        "scoreDisplay": "3.9M",
+        "summary": "image-to-video · diffusion-single-file · 18,179 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/Lightricks/LTX-2.5",
+        "repo": "Lightricks/LTX-2.5",
+        "tags": [
+          "image-to-video",
+          "diffusion-single-file"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "18179"
+          },
+          {
+            "label": "Task",
+            "value": "image-to-video"
+          },
+          {
+            "label": "Library",
+            "value": "diffusion-single-file"
+          }
+        ]
+      },
+      {
+        "rank": 15,
+        "id": "nvidia-nvidia-nemotron-labs-dory2-0-4b-gguf",
+        "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+        "provider": "nvidia",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 206344,
+        "scoreDisplay": "206,344",
+        "summary": "text-generation · llama.cpp · 696 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+        "repo": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+        "tags": [
+          "text-generation",
+          "llama.cpp"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "696"
+          },
+          {
+            "label": "Task",
+            "value": "text-generation"
+          },
+          {
+            "label": "Library",
+            "value": "llama.cpp"
+          }
+        ]
+      },
+      {
+        "rank": 16,
+        "id": "ista-daslab-nemochonk-nano-95b-a7b-preview-gsq-rco-gguf",
+        "name": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+        "provider": "ISTA-DASLab",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 1108093,
+        "scoreDisplay": "1.1M",
+        "summary": "image-text-to-text · gguf · 492 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+        "repo": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+        "tags": [
+          "image-text-to-text",
+          "gguf"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "492"
+          },
+          {
+            "label": "Task",
+            "value": "image-text-to-text"
+          },
+          {
+            "label": "Library",
+            "value": "gguf"
+          }
+        ]
+      },
+      {
+        "rank": 17,
+        "id": "nvidia-nemotron-labs-cascade-3-30b-a3b",
+        "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "provider": "nvidia",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 27255,
+        "scoreDisplay": "27,255",
+        "summary": "text-generation · transformers · 1,416 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "repo": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "tags": [
+          "text-generation",
+          "transformers"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "1416"
+          },
+          {
+            "label": "Task",
+            "value": "text-generation"
+          },
+          {
+            "label": "Library",
+            "value": "transformers"
+          }
+        ]
+      },
+      {
+        "rank": 18,
+        "id": "atomicchat-qwen4-35b-a3b-uncensored-gguf",
+        "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "provider": "AtomicChat",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 21597927,
+        "scoreDisplay": "21.6M",
+        "summary": "image-text-to-text · gguf · 5,459 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "repo": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "tags": [
+          "image-text-to-text",
+          "gguf"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "5459"
+          },
+          {
+            "label": "Task",
+            "value": "image-text-to-text"
+          },
+          {
+            "label": "Library",
+            "value": "gguf"
+          }
+        ]
+      },
+      {
+        "rank": 19,
+        "id": "atomicchat-muse-glimmer-1-5-30b-uncensored-gguf",
+        "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+        "provider": "AtomicChat",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 5452011,
+        "scoreDisplay": "5.5M",
+        "summary": "image-text-to-text · gguf · 1,457 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+        "repo": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+        "tags": [
+          "image-text-to-text",
+          "gguf"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "1457"
+          },
+          {
+            "label": "Task",
+            "value": "image-text-to-text"
+          },
+          {
+            "label": "Library",
+            "value": "gguf"
+          }
+        ]
+      },
+      {
+        "rank": 20,
+        "id": "ista-daslab-muse-glimmer-1-5-30b-gsq-rco-gguf",
+        "name": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+        "provider": "ISTA-DASLab",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 1775737,
+        "scoreDisplay": "1.8M",
+        "summary": "image-text-to-text · gguf · 751 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+        "repo": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+        "tags": [
+          "image-text-to-text",
+          "gguf"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "751"
+          },
+          {
+            "label": "Task",
+            "value": "image-text-to-text"
+          },
+          {
+            "label": "Library",
+            "value": "gguf"
+          }
+        ]
+      },
+      {
+        "rank": 21,
+        "id": "black-forest-labs-flux-3-image-klein-comfy",
+        "name": "black-forest-labs/flux-3-image-klein-comfy",
+        "provider": "black-forest-labs",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 1240185,
+        "scoreDisplay": "1.2M",
+        "summary": "image-to-image · diffusion-single-file · 6,376 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+        "repo": "black-forest-labs/flux-3-image-klein-comfy",
+        "tags": [
+          "image-to-image",
+          "diffusion-single-file"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "6376"
+          },
+          {
+            "label": "Task",
+            "value": "image-to-image"
+          },
+          {
+            "label": "Library",
+            "value": "diffusion-single-file"
+          }
+        ]
+      },
+      {
+        "rank": 22,
+        "id": "sauers-daughter-eim1",
+        "name": "Sauers/daughter-eim1",
+        "provider": "Sauers",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 4631,
+        "scoreDisplay": "4,631",
+        "summary": "text-generation · pytorch · 401 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/Sauers/daughter-eim1",
+        "repo": "Sauers/daughter-eim1",
+        "tags": [
+          "text-generation",
+          "pytorch"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "401"
+          },
+          {
+            "label": "Task",
+            "value": "text-generation"
+          },
+          {
+            "label": "Library",
+            "value": "pytorch"
+          }
+        ]
+      },
+      {
+        "rank": 23,
+        "id": "facebook-stem-fission",
+        "name": "facebook/stem-fission",
+        "provider": "facebook",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 0,
+        "scoreDisplay": "0",
+        "summary": "audio-to-audio · stem-fission · 275 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/facebook/stem-fission",
+        "repo": "facebook/stem-fission",
+        "tags": [
+          "audio-to-audio",
+          "stem-fission"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "275"
+          },
+          {
+            "label": "Task",
+            "value": "audio-to-audio"
+          },
+          {
+            "label": "Library",
+            "value": "stem-fission"
+          }
+        ]
+      },
+      {
+        "rank": 24,
+        "id": "loyalai-loyal-6gb",
+        "name": "LoyalAI/loyal-6gb",
+        "provider": "LoyalAI",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 611538,
+        "scoreDisplay": "611,538",
+        "summary": "text-generation · gguf · 1,296 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/LoyalAI/loyal-6gb",
+        "repo": "LoyalAI/loyal-6gb",
+        "tags": [
+          "text-generation",
+          "gguf"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "1296"
+          },
+          {
+            "label": "Task",
+            "value": "text-generation"
+          },
+          {
+            "label": "Library",
+            "value": "gguf"
+          }
+        ]
+      },
+      {
+        "rank": 25,
+        "id": "unsloth-muse-glimmer-1-5-30b-gguf",
+        "name": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+        "provider": "unsloth",
+        "country": "Global",
+        "isOpenSource": true,
+        "score": 4523281,
+        "scoreDisplay": "4.5M",
+        "summary": "image-text-to-text · transformers · 1,254 likes",
+        "modelSlug": null,
+        "ai0006ModelUrl": null,
+        "officialUrl": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+        "repo": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+        "tags": [
+          "image-text-to-text",
+          "transformers"
+        ],
+        "secondaryMetrics": [
+          {
+            "label": "Likes",
+            "value": "1254"
+          },
+          {
+            "label": "Task",
+            "value": "image-text-to-text"
+          },
+          {
+            "label": "Library",
+            "value": "transformers"
+          }
+        ]
+      }
+    ]
   }
 ]

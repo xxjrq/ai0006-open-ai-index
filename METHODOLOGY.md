@@ -12,11 +12,11 @@ This repository is an automated open-data snapshot generated from verified publi
 ## Latest Snapshot Summary
 
 - **Snapshot Date:** `2026-12-31`
-- **Synced Timestamp:** `2026-12-31T00:43:48.477Z`
+- **Synced Timestamp:** `2026-12-31T01:41:03.282Z`
 - **Models Tracked:** `516`
 - **Live Free Endpoints:** `18`
-- **Leaderboards Exported:** `11`
-- **MCP Servers Indexed:** `145`
+- **Leaderboards Exported:** `12`
+- **MCP Servers Indexed:** `160`
 - **Trending GitHub MCP Repos:** `30`
 
 ## Full Interactive Explorer

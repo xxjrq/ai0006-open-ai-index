@@ -1,6 +1,6 @@
 # AI Model Leaderboards Index (2026-12-31)
 
-All 11 live leaderboards mirrored from **[ai0006.com/rankings](https://ai0006.com/rankings)**:
+All 12 live leaderboards mirrored from **[ai0006.com/rankings](https://ai0006.com/rankings)**:
 
 | Leaderboard | Domain | Primary Metric | Entries | Interactive Web View |
 | :--- | :--- | :--- | :---: | :--- |
@@ -15,10 +15,11 @@ All 11 live leaderboards mirrored from **[ai0006.com/rankings](https://ai0006.co
 | [LLM Coding (TB 4.0)](./coding-agent-models.md) | Coding & Agents | Terminal-Bench 4.0 | 40 | [Live Table](https://ai0006.com/rankings/coding-agent-models) |
 | [Top AI Labs](./ai-companies.md) | Labs & Ecosystems | Flagship Peak | 23 | [Live Table](https://ai0006.com/rankings/ai-companies) |
 | [OpenRouter Usage](./llm-usage-openrouter.md) | Labs & Ecosystems | Weekly Tokens | 15 | [Live Table](https://ai0006.com/rankings/llm-usage-openrouter) |
+| [HF Trending](./huggingface-trending.md) | Open Source | Downloads | 25 | [Live Table](https://ai0006.com/rankings/huggingface-trending) |
 
 ## Machine-Readable JSON
 
-- [`../data/rankings-summary.json`](../data/rankings-summary.json) — All 11 leaderboards in one JSON array
+- [`../data/rankings-summary.json`](../data/rankings-summary.json) — All 12 leaderboards in one JSON array
 - [`../data/coding-agent-models.json`](../data/coding-agent-models.json) — Terminal-Bench 4.0 coding agents slice
 - [`../data/global-llm.json`](../data/global-llm.json) — Composite global LLM slice
 - [`../data/open-weight-llm.json`](../data/open-weight-llm.json) — Self-hostable open-weight models slice
