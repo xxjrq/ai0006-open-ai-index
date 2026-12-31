@@ -7,7 +7,7 @@
 
 Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0**, **Global Intelligence**, **Open-Weight LLMs**), active **OpenRouter `:free` API endpoints**, and **trending MCP repositories**—maintained by **[ai0006.com](https://ai0006.com/)**.
 
-> **Snapshot:** `2026-12-30` · **Models Tracked:** `518` · **Leaderboards:** `11` · **Free Endpoints:** `18` · **MCP Servers:** `143`  
+> **Snapshot:** `2026-12-30` · **Models Tracked:** `518` · **Leaderboards:** `11` · **Free Endpoints:** `18` · **MCP Servers:** `153`  
 > **Zero-Fabrication Policy:** Every number comes from verified upstream records. Missing metrics are marked `N/A`. See [`METHODOLOGY.md`](./METHODOLOGY.md).
 
 ---
@@ -120,7 +120,7 @@ Consume directly from `data/`:
 - `data/free-api-catalog.json` — Curated no-card free-tier provider reset rules
 - `data/mcp-trending.json` — Top 30 trending GitHub MCP repositories
 - `data/models-pricing.json` — 518 models pricing, context, and benchmark metadata
-- `data/mcp-servers-index.json` — 143 MCP server presets
+- `data/mcp-servers-index.json` — 153 MCP server presets
 
 ## Embed Live Shields.io Badges
 

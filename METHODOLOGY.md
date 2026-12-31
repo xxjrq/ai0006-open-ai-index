@@ -16,7 +16,7 @@ This repository is an automated open-data snapshot generated from verified publi
 - **Models Tracked:** `518`
 - **Live Free Endpoints:** `18`
 - **Leaderboards Exported:** `11`
-- **MCP Servers Indexed:** `143`
+- **MCP Servers Indexed:** `153`
 - **Trending GitHub MCP Repos:** `30`
 
 ## Full Interactive Explorer

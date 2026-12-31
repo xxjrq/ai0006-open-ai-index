@@ -2273,5 +2273,65 @@
     ],
     "summary": "Open-source MCP server for querying Google Search Console analytics, queries, CTR gaps, and page indexing performance via natural language.",
     "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "mailerlite-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/mailerlite-mcp",
+    "name": "MailerLite MCP Server (Official Remote HTTP)",
+    "packageName": "https://mcp.mailerlite.com/mcp",
+    "category": "Marketing & Email",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Official first-party MailerLite remote HTTP MCP server (https://mcp.mailerlite.com/mcp) for managing email marketing campaigns, subscribers, and automations from AI assistants.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "servicenow-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/servicenow-mcp",
+    "name": "ServiceNow MCP Server (Community SSO)",
+    "packageName": "servicenow-mcp",
+    "category": "Enterprise ITSM & Ops",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "summary": "Community MIT-licensed ServiceNow ITSM MCP server (npm: servicenow-mcp, v1.2.0) supporting browser-based enterprise SSO for incidents, changes, CMDB, and knowledge workflows.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "databricks-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/databricks-mcp",
+    "name": "Databricks MCP Server (Community)",
+    "packageName": "databricks-mcp-server",
+    "category": "Data & Analytics",
+    "command": "npx",
+    "clients": [
+      "VS Code",
+      "Cursor",
+      "Claude Code"
+    ],
+    "summary": "Community Databricks MCP server (npm: databricks-mcp-server, v0.0.10, bin verified) enabling AI coding and data assistants to interact with Databricks workspaces.",
+    "updatedAt": "2026-12-30"
+  },
+  {
+    "slug": "claude-code-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/claude-code-mcp",
+    "name": "Claude Code MCP Integration & Server Mode",
+    "packageName": "@anthropic-ai/claude-code",
+    "category": "AI Coding & Agents",
+    "command": "claude",
+    "clients": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor"
+    ],
+    "summary": "Official Claude Code CLI MCP workflows—both connecting external MCP servers via `claude mcp add` and exposing Claude Code tools to MCP hosts via `claude mcp serve`.",
+    "updatedAt": "2026-12-30"
   }
 ]
