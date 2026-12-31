@@ -7,7 +7,7 @@
 
 Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0**, **Global Intelligence**, **Open-Weight LLMs**), active **OpenRouter `:free` API endpoints**, and **trending MCP repositories**—maintained by **[ai0006.com](https://ai0006.com/)**.
 
-> **Snapshot:** `2026-12-31` · **Models Tracked:** `516` · **Leaderboards:** `11` · **Free Endpoints:** `18` · **MCP Servers:** `145`  
+> **Snapshot:** `2026-12-31` · **Models Tracked:** `516` · **Leaderboards:** `12` · **Free Endpoints:** `18` · **MCP Servers:** `160` · **AI Tools:** `456` · **Comparisons:** `300` · **Alternatives:** `188`  
 > **Zero-Fabrication Policy:** Every number comes from verified upstream records. Missing metrics are marked `N/A`. See [`METHODOLOGY.md`](./METHODOLOGY.md).
 
 ---
@@ -23,9 +23,14 @@ Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0*
 | **Free LLM API Radar** | Live OpenRouter `:free` endpoints + no-card provider reset rules | [ai0006.com/free-llm-api](https://ai0006.com/free-llm-api) |
 | **API Pricing Calculator** | Multi-model input/output token cost & monthly spend comparison | [ai0006.com/tools/llm-api-pricing-calculator](https://ai0006.com/tools/llm-api-pricing-calculator) |
 | **Local VRAM Calculator** | FP16 / Q8 / Q4 weights + KV cache + CUDA overhead GPU sizer | [ai0006.com/tools/vram-calculator](https://ai0006.com/tools/vram-calculator) |
-| **MCP Config Generator** | 145 MCP servers with Cursor / Claude Code / Windows `cmd /c` JSON | [ai0006.com/tools/mcp-config-generator](https://ai0006.com/tools/mcp-config-generator) |
+| **MCP Config Generator** | 160 MCP servers with Cursor / Claude Code / Windows `cmd /c` JSON | [ai0006.com/tools/mcp-config-generator](https://ai0006.com/tools/mcp-config-generator) |
 | **Claude Code Config Builder** | Least-privilege `.claude/settings.json` deny rules & `CLAUDE.md` templates | [ai0006.com/tools/claude-code-config](https://ai0006.com/tools/claude-code-config) |
 | **AI Chat Playground** | Side-by-side multi-model prompt cost & latency comparator | [ai0006.com/tools/ai-chat-playground](https://ai0006.com/tools/ai-chat-playground) |
+| **AI PPT Generator** | Structured slide outline builder with instant `.pptx` PowerPoint export | [ai0006.com/tools/ai-ppt-generator](https://ai0006.com/tools/ai-ppt-generator) |
+| **Live SVG Badges Builder** | Auto-updating SVG badges for GitHub READMEs (`:free` API & model specs) | [ai0006.com/badges](https://ai0006.com/badges) |
+| **AI News & Model Updates** | Daily verified LLM releases, API price cuts & benchmark updates | [ai0006.com/ai-news](https://ai0006.com/ai-news) |
+| **AI Opportunities & Blueprints** | Costed AI agency, micro-SaaS & workflow automation opportunity directory | [ai0006.com/opportunities](https://ai0006.com/opportunities) |
+| **AI Tools & Alternatives Hub** | 456 curated AI tools, 300 head-to-head comparisons & 188 alternatives guides | [ai0006.com/ai-tools](https://ai0006.com/ai-tools) |
 
 ---
 
@@ -93,7 +98,7 @@ See the complete live-synced guide in **[`awesome-free-llm-api.md`](./awesome-fr
 
 ## Trending GitHub MCP Repositories (Top 10)
 
-Full 30-repo JSON in [`data/mcp-trending.json`](./data/mcp-trending.json) · Interactive MCP Directory (145 presets) at **[ai0006.com/mcp](https://ai0006.com/mcp)**:
+Full 30-repo JSON in [`data/mcp-trending.json`](./data/mcp-trending.json) · Interactive MCP Directory (160 presets) at **[ai0006.com/mcp](https://ai0006.com/mcp)**:
 
 | Repository | Stars | Language | Summary |
 | :--- | ---: | :---: | :--- |
@@ -123,10 +128,13 @@ Consume directly from `data/`:
 - `data/free-api-catalog.json` — Curated no-card free-tier provider reset rules
 - `data/mcp-trending.json` — Top 30 trending GitHub MCP repositories
 - `data/models-pricing.json` — 516 models pricing, context, and benchmark metadata
-- `data/mcp-servers-index.json` — 145 MCP server presets
+- `data/mcp-servers-index.json` — 160 MCP server presets
 
-### Live Changelogs & Syndication Feeds on ai0006.com
+### Live Changelogs, Badges & Hubs on ai0006.com
 
+- **AI News & Updates Hub:** [ai0006.com/ai-news](https://ai0006.com/ai-news)
+- **AI Opportunities Directory:** [ai0006.com/opportunities](https://ai0006.com/opportunities)
+- **Live SVG Badges Builder:** [ai0006.com/badges](https://ai0006.com/badges)
 - **Free LLM API Changelog (HTML):** [ai0006.com/free-llm-api/changelog](https://ai0006.com/free-llm-api/changelog)
 - **Free LLM API Changelog (JSON):** [ai0006.com/free-llm-api/changelog.json](https://ai0006.com/free-llm-api/changelog.json)
 - **Model Pricing & Release Changelog:** [ai0006.com/models/changelog](https://ai0006.com/models/changelog)
