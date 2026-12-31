@@ -1,7 +1,7 @@
 # 2026 LLM Arena & Global AI Leaderboard — Intelligence, Coding, Speed & Price
 
 > **Synced:** `2026-12-30` · **Metric:** Intelligence Index · **Entries:** 43  
-> **Interactive Explorer:** [https://ai0006.com/rankings/global-llm](https://ai0006.com/rankings/global-llm) · **Back to Index:** [`../README.md`](../README.md)
+> **Interactive Explorer:** [ai0006.com/rankings/global-llm](https://ai0006.com/rankings/global-llm) · **Back to Index:** [`../README.md`](../README.md)
 
 Live LLM arena and global AI model leaderboard ranking frontier language models by composite intelligence, Terminal-Bench 4.0 coding, reasoning benchmarks, output throughput (tokens/s), and per-1M API pricing.
 

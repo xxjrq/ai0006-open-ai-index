@@ -1,7 +1,7 @@
 # 2026 Best AI Video Generation Models Leaderboard (Text-to-Video Elo)
 
 > **Synced:** `2026-12-30` · **Metric:** Arena Elo · **Entries:** 45  
-> **Interactive Explorer:** [https://ai0006.com/rankings/video-models](https://ai0006.com/rankings/video-models) · **Back to Index:** [`../README.md`](../README.md)
+> **Interactive Explorer:** [ai0006.com/rankings/video-models](https://ai0006.com/rankings/video-models) · **Back to Index:** [`../README.md`](../README.md)
 
 Live Text-to-Video Arena Elo leaderboard comparing top AI video models across motion quality, prompt adherence, physics consistency, blind test appearances, and cost per minute.
 

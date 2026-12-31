@@ -21,7 +21,7 @@ This repository is an automated open-data snapshot generated from verified publi
 
 ## Full Interactive Explorer
 
-- Model Directory & Specs: [https://ai0006.com/models](https://ai0006.com/models)
-- Live Leaderboards: [https://ai0006.com/rankings](https://ai0006.com/rankings)
-- Free LLM API Radar: [https://ai0006.com/free-llm-api](https://ai0006.com/free-llm-api)
-- Developer Calculators & Config Builders: [https://ai0006.com/tools](https://ai0006.com/tools)
+- Model Directory & Specs: [ai0006.com/models](https://ai0006.com/models)
+- Live Leaderboards: [ai0006.com/rankings](https://ai0006.com/rankings)
+- Free LLM API Radar: [ai0006.com/free-llm-api](https://ai0006.com/free-llm-api)
+- Developer Calculators & Config Builders: [ai0006.com/tools](https://ai0006.com/tools)

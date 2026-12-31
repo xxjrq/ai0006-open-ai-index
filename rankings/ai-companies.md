@@ -1,7 +1,7 @@
 # 2026 Top AI Labs & Model Creators Leaderboard
 
 > **Synced:** `2026-12-29` · **Metric:** Flagship Peak · **Entries:** 23  
-> **Interactive Explorer:** [https://ai0006.com/rankings/ai-companies](https://ai0006.com/rankings/ai-companies) · **Back to Index:** [`../README.md`](../README.md)
+> **Interactive Explorer:** [ai0006.com/rankings/ai-companies](https://ai0006.com/rankings/ai-companies) · **Back to Index:** [`../README.md`](../README.md)
 
 Compare leading AI research labs and model providers (Anthropic, OpenAI, Google, Meta, DeepSeek, Alibaba, Moonshot, Z.ai) by flagship benchmark peak and model count.
 

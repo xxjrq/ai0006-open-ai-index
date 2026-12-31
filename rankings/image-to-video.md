@@ -1,7 +1,7 @@
 # 2026 Image-to-Video AI Models Leaderboard (I2V Arena Elo)
 
 > **Synced:** `2026-12-29` · **Metric:** Arena Elo · **Entries:** 45  
-> **Interactive Explorer:** [https://ai0006.com/rankings/image-to-video](https://ai0006.com/rankings/image-to-video) · **Back to Index:** [`../README.md`](../README.md)
+> **Interactive Explorer:** [ai0006.com/rankings/image-to-video](https://ai0006.com/rankings/image-to-video) · **Back to Index:** [`../README.md`](../README.md)
 
 Compare Image-to-Video AI generators ranked by live human blind evaluation Elo score, consistency, and generation cost per minute.
 

@@ -16,16 +16,16 @@ Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0*
 
 | Resource | What It Solves | Live URL |
 | :--- | :--- | :--- |
-| **Coding LLM Leaderboard** | Terminal-Bench 4.0 autonomous CLI scores, `tok/s` speed, and $/1M pricing | [https://ai0006.com/rankings/coding-agent-models](https://ai0006.com/rankings/coding-agent-models) |
-| **LLM Pareto Frontier Hub** | Cost-vs-intelligence & coding efficiency frontier across live OpenRouter models | [https://ai0006.com/rankings/pareto-frontier](https://ai0006.com/rankings/pareto-frontier) |
-| **Batch API Savings Index** | Live OpenRouter `:batch` vs. real-time $/1M discounts & token savings | [https://ai0006.com/rankings/batch-api-savings](https://ai0006.com/rankings/batch-api-savings) |
-| **Local LLM Hardware Matrix** | VRAM envelopes, quantization sizing & GPU hardware fit for open-weight models | [https://ai0006.com/rankings/local-llm-hardware](https://ai0006.com/rankings/local-llm-hardware) |
-| **Free LLM API Radar** | Live OpenRouter `:free` endpoints + no-card provider reset rules | [https://ai0006.com/free-llm-api](https://ai0006.com/free-llm-api) |
-| **API Pricing Calculator** | Multi-model input/output token cost & monthly spend comparison | [https://ai0006.com/tools/llm-api-pricing-calculator](https://ai0006.com/tools/llm-api-pricing-calculator) |
-| **Local VRAM Calculator** | FP16 / Q8 / Q4 weights + KV cache + CUDA overhead GPU sizer | [https://ai0006.com/tools/vram-calculator](https://ai0006.com/tools/vram-calculator) |
-| **MCP Config Generator** | 145 MCP servers with Cursor / Claude Code / Windows `cmd /c` JSON | [https://ai0006.com/tools/mcp-config-generator](https://ai0006.com/tools/mcp-config-generator) |
-| **Claude Code Config Builder** | Least-privilege `.claude/settings.json` deny rules & `CLAUDE.md` templates | [https://ai0006.com/tools/claude-code-config](https://ai0006.com/tools/claude-code-config) |
-| **AI Chat Playground** | Side-by-side multi-model prompt cost & latency comparator | [https://ai0006.com/tools/ai-chat-playground](https://ai0006.com/tools/ai-chat-playground) |
+| **Coding LLM Leaderboard** | Terminal-Bench 4.0 autonomous CLI scores, `tok/s` speed, and $/1M pricing | [ai0006.com/rankings/coding-agent-models](https://ai0006.com/rankings/coding-agent-models) |
+| **LLM Pareto Frontier Hub** | Cost-vs-intelligence & coding efficiency frontier across live OpenRouter models | [ai0006.com/rankings/pareto-frontier](https://ai0006.com/rankings/pareto-frontier) |
+| **Batch API Savings Index** | Live OpenRouter `:batch` vs. real-time $/1M discounts & token savings | [ai0006.com/rankings/batch-api-savings](https://ai0006.com/rankings/batch-api-savings) |
+| **Local LLM Hardware Matrix** | VRAM envelopes, quantization sizing & GPU hardware fit for open-weight models | [ai0006.com/rankings/local-llm-hardware](https://ai0006.com/rankings/local-llm-hardware) |
+| **Free LLM API Radar** | Live OpenRouter `:free` endpoints + no-card provider reset rules | [ai0006.com/free-llm-api](https://ai0006.com/free-llm-api) |
+| **API Pricing Calculator** | Multi-model input/output token cost & monthly spend comparison | [ai0006.com/tools/llm-api-pricing-calculator](https://ai0006.com/tools/llm-api-pricing-calculator) |
+| **Local VRAM Calculator** | FP16 / Q8 / Q4 weights + KV cache + CUDA overhead GPU sizer | [ai0006.com/tools/vram-calculator](https://ai0006.com/tools/vram-calculator) |
+| **MCP Config Generator** | 145 MCP servers with Cursor / Claude Code / Windows `cmd /c` JSON | [ai0006.com/tools/mcp-config-generator](https://ai0006.com/tools/mcp-config-generator) |
+| **Claude Code Config Builder** | Least-privilege `.claude/settings.json` deny rules & `CLAUDE.md` templates | [ai0006.com/tools/claude-code-config](https://ai0006.com/tools/claude-code-config) |
+| **AI Chat Playground** | Side-by-side multi-model prompt cost & latency comparator | [ai0006.com/tools/ai-chat-playground](https://ai0006.com/tools/ai-chat-playground) |
 
 ---
 
@@ -127,10 +127,10 @@ Consume directly from `data/`:
 
 ### Live Changelogs & Syndication Feeds on ai0006.com
 
-- **Free LLM API Changelog (HTML):** [https://ai0006.com/free-llm-api/changelog](https://ai0006.com/free-llm-api/changelog)
-- **Free LLM API Changelog (JSON):** [https://ai0006.com/free-llm-api/changelog.json](https://ai0006.com/free-llm-api/changelog.json)
-- **Model Pricing & Release Changelog:** [https://ai0006.com/models/changelog](https://ai0006.com/models/changelog)
-- **RSS / Atom Feed:** [https://ai0006.com/feed.xml](https://ai0006.com/feed.xml)
+- **Free LLM API Changelog (HTML):** [ai0006.com/free-llm-api/changelog](https://ai0006.com/free-llm-api/changelog)
+- **Free LLM API Changelog (JSON):** [ai0006.com/free-llm-api/changelog.json](https://ai0006.com/free-llm-api/changelog.json)
+- **Model Pricing & Release Changelog:** [ai0006.com/models/changelog](https://ai0006.com/models/changelog)
+- **RSS / Atom Feed:** [ai0006.com/feed.xml](https://ai0006.com/feed.xml)
 
 ## Embed Live Shields.io Badges
 
@@ -142,4 +142,4 @@ Consume directly from `data/`:
 ## License & Attribution
 
 - **Export & Scripts:** [MIT License](./LICENSE)
-- **Web Explorer & Calculators:** [https://ai0006.com](https://ai0006.com)
+- **Web Explorer & Calculators:** [ai0006.com](https://ai0006.com)

@@ -1,7 +1,7 @@
 # 2026 Leading Chinese AI Models Leaderboard (DeepSeek / Qwen / Kimi / MiniMax / GLM)
 
 > **Synced:** `2026-12-29` · **Metric:** Win Rate · **Entries:** 50  
-> **Interactive Explorer:** [https://ai0006.com/rankings/domestic-llm](https://ai0006.com/rankings/domestic-llm) · **Back to Index:** [`../README.md`](../README.md)
+> **Interactive Explorer:** [ai0006.com/rankings/domestic-llm](https://ai0006.com/rankings/domestic-llm) · **Back to Index:** [`../README.md`](../README.md)
 
 Track frontier Chinese models including MiniMax-M4, Kimi K3, Qwen4, DeepSeek, and GLM across open-weight and commercial enterprise benchmarks.
 

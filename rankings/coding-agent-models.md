@@ -1,7 +1,7 @@
 # 2026 LLM Coding Leaderboard — Terminal-Bench 4.0 & Agent Benchmarks
 
 > **Synced:** `2026-12-30` · **Metric:** Terminal-Bench 4.0 · **Entries:** 40  
-> **Interactive Explorer:** [https://ai0006.com/rankings/coding-agent-models](https://ai0006.com/rankings/coding-agent-models) · **Back to Index:** [`../README.md`](../README.md)
+> **Interactive Explorer:** [ai0006.com/rankings/coding-agent-models](https://ai0006.com/rankings/coding-agent-models) · **Back to Index:** [`../README.md`](../README.md)
 
 Live 2026 LLM coding leaderboard ranking AI models on real terminal execution and autonomous coding tasks (Terminal-Bench 4.0 & SciCode), covering Claude Opus 5.6 vs Sonnet 5.6, Gemini 4 Argon, DeepSeek-V4.1-Flash, and per-1M API pricing.
 

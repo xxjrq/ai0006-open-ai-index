@@ -1,7 +1,7 @@
 # 2026 Local & Open-Weight LLM Leaderboard — Self-Hosting (Ollama / vLLM)
 
 > **Synced:** `2026-12-30` · **Metric:** Intelligence Index · **Entries:** 21  
-> **Interactive Explorer:** [https://ai0006.com/rankings/open-weight-llm](https://ai0006.com/rankings/open-weight-llm) · **Back to Index:** [`../README.md`](../README.md)
+> **Interactive Explorer:** [ai0006.com/rankings/open-weight-llm](https://ai0006.com/rankings/open-weight-llm) · **Back to Index:** [`../README.md`](../README.md)
 
 Live 2026 local & open-weight LLM leaderboard comparing self-hostable models (DeepSeek, Kimi, Qwen, GLM, gpt-oss-120b, Mistral) for Ollama and vLLM across reasoning intelligence, coding accuracy, and token throughput. Standard official weights only; no uncensored/abliterated scores are published.
 

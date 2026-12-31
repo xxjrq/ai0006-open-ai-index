@@ -1,7 +1,7 @@
 # OpenRouter Weekly LLM Usage Rankings (Trillion Tokens)
 
 > **Synced:** `2026-12-29` · **Metric:** Weekly Tokens · **Entries:** 15  
-> **Interactive Explorer:** [https://ai0006.com/rankings/llm-usage-openrouter](https://ai0006.com/rankings/llm-usage-openrouter) · **Back to Index:** [`../README.md`](../README.md)
+> **Interactive Explorer:** [ai0006.com/rankings/llm-usage-openrouter](https://ai0006.com/rankings/llm-usage-openrouter) · **Back to Index:** [`../README.md`](../README.md)
 
 See which LLMs developers actually call in production based on OpenRouter weekly token volume snapshots.
 

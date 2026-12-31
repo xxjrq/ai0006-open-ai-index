@@ -1,7 +1,7 @@
 # 2026 AI Image Generation Models Leaderboard (Text-to-Image Elo)
 
 > **Synced:** `2026-12-25` · **Metric:** Arena Elo · **Entries:** 65  
-> **Interactive Explorer:** [https://ai0006.com/rankings/image-models](https://ai0006.com/rankings/image-models) · **Back to Index:** [`../README.md`](../README.md)
+> **Interactive Explorer:** [ai0006.com/rankings/image-models](https://ai0006.com/rankings/image-models) · **Back to Index:** [`../README.md`](../README.md)
 
 Live Text-to-Image Arena leaderboard ranking leading AI image models by Elo rating, blind evaluation counts, and price per 1,000 generated images.
 

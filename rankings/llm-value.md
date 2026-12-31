@@ -1,7 +1,7 @@
 # Best Value LLM APIs 2026 — Performance-per-Dollar Efficiency Index
 
 > **Synced:** `2026-12-30` · **Metric:** Efficiency Score · **Entries:** 40  
-> **Interactive Explorer:** [https://ai0006.com/rankings/llm-value](https://ai0006.com/rankings/llm-value) · **Back to Index:** [`../README.md`](../README.md)
+> **Interactive Explorer:** [ai0006.com/rankings/llm-value](https://ai0006.com/rankings/llm-value) · **Back to Index:** [`../README.md`](../README.md)
 
 Identify high-intelligence, budget-friendly LLMs maximizing coding and reasoning accuracy per dollar spent across commercial and open-weight providers.
 

@@ -1,7 +1,7 @@
 # Fastest LLM APIs Leaderboard — Output Throughput (Tokens/s)
 
 > **Synced:** `2026-12-30` · **Metric:** Output Speed · **Entries:** 65  
-> **Interactive Explorer:** [https://ai0006.com/rankings/llm-speed](https://ai0006.com/rankings/llm-speed) · **Back to Index:** [`../README.md`](../README.md)
+> **Interactive Explorer:** [ai0006.com/rankings/llm-speed](https://ai0006.com/rankings/llm-speed) · **Back to Index:** [`../README.md`](../README.md)
 
 Benchmark low-latency and ultra-fast LLM inference endpoints ranked by measured output tokens per second (tok/s), pairing speed with intelligence and pricing.
 
