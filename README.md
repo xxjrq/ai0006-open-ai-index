@@ -125,6 +125,13 @@ Consume directly from `data/`:
 - `data/models-pricing.json` — 516 models pricing, context, and benchmark metadata
 - `data/mcp-servers-index.json` — 145 MCP server presets
 
+### Live Changelogs & Syndication Feeds on ai0006.com
+
+- **Free LLM API Changelog (HTML):** [https://ai0006.com/free-llm-api/changelog](https://ai0006.com/free-llm-api/changelog)
+- **Free LLM API Changelog (JSON):** [https://ai0006.com/free-llm-api/changelog.json](https://ai0006.com/free-llm-api/changelog.json)
+- **Model Pricing & Release Changelog:** [https://ai0006.com/models/changelog](https://ai0006.com/models/changelog)
+- **RSS / Atom Feed:** [https://ai0006.com/feed.xml](https://ai0006.com/feed.xml)
+
 ## Embed Live Shields.io Badges
 
 ```markdown
