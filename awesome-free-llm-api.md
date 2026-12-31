@@ -1,4 +1,4 @@
-# Awesome Free LLM APIs (Live Radar · 2026-12-30)
+# Awesome Free LLM APIs (Live Radar · 2026-12-31)
 
 [![Live Free LLM APIs](https://img.shields.io/badge/free_endpoints-18_live-10b981)](https://ai0006.com/free-llm-api)
 
@@ -10,7 +10,7 @@ Curated + daily-synced index of **active OpenRouter `:free` / $0 endpoints** and
 
 ## 1. Live OpenRouter Free Endpoints (18 Active)
 
-Synced `2026-12-30` from OpenRouter catalog (`data/free-models.json`):
+Synced `2026-12-31` from OpenRouter catalog (`data/free-models.json`):
 
 | Model ID | Provider | Context | Modality | Open Weights | Notes |
 | :--- | :--- | :---: | :--- | :---: | :--- |

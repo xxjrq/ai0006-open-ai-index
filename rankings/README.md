@@ -1,4 +1,4 @@
-# AI Model Leaderboards Index (2026-12-30)
+# AI Model Leaderboards Index (2026-12-31)
 
 All 11 live leaderboards mirrored from **[ai0006.com/rankings](https://ai0006.com/rankings)**:
 

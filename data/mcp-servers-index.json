@@ -139,22 +139,6 @@
     "updatedAt": "2026-12-30"
   },
   {
-    "slug": "sequential-thinking",
-    "ai0006Url": "https://ai0006.com/mcp/sequential-thinking",
-    "name": "Sequential Thinking MCP",
-    "packageName": "@modelcontextprotocol/server-sequential-thinking",
-    "category": "Reasoning & Planning",
-    "command": "npx",
-    "clients": [
-      "Claude Desktop",
-      "Claude Code",
-      "Cursor",
-      "Windsurf"
-    ],
-    "summary": "Official structured reasoning MCP enabling dynamic multi-step problem decomposition, hypothesis revision, and planning.",
-    "updatedAt": "2026-12-30"
-  },
-  {
     "slug": "brave-search",
     "ai0006Url": "https://ai0006.com/mcp/brave-search",
     "name": "Brave Search MCP",
@@ -167,21 +151,6 @@
       "Cursor"
     ],
     "summary": "Privacy-first live web & news search MCP for local AI assistants, backed by Brave Search API (2,000 free queries/mo).",
-    "updatedAt": "2026-12-30"
-  },
-  {
-    "slug": "notion",
-    "ai0006Url": "https://ai0006.com/mcp/notion",
-    "name": "Notion MCP",
-    "packageName": "@notionhq/notion-mcp-server",
-    "category": "Productivity & Docs",
-    "command": "npx",
-    "clients": [
-      "Claude Desktop",
-      "Cursor",
-      "Claude Code"
-    ],
-    "summary": "Official Notion MCP server to search workspace wikis, read product specs, and update project trackers directly from your AI client.",
     "updatedAt": "2026-12-30"
   },
   {
@@ -1088,21 +1057,6 @@
     "updatedAt": "2026-12-30"
   },
   {
-    "slug": "cloudflare-workers",
-    "ai0006Url": "https://ai0006.com/mcp/cloudflare-workers",
-    "name": "Cloudflare Workers Bindings & Logs MCP",
-    "packageName": "@cloudflare/mcp-server-cloudflare",
-    "category": "DevOps & Cloud",
-    "command": "npx",
-    "clients": [
-      "Claude Code",
-      "Cursor",
-      "Windsurf"
-    ],
-    "summary": "Official Cloudflare Workers MCP server to inspect Worker tail logs, D1 SQLite tables, KV namespaces, and R2 buckets.",
-    "updatedAt": "2026-12-30"
-  },
-  {
     "slug": "grafana-loki",
     "ai0006Url": "https://ai0006.com/mcp/grafana-loki",
     "name": "Grafana Loki LogQL MCP",
@@ -1742,22 +1696,6 @@
     "updatedAt": "2026-12-30"
   },
   {
-    "slug": "hubspot-crm",
-    "ai0006Url": "https://ai0006.com/mcp/hubspot-crm",
-    "name": "HubSpot CRM MCP",
-    "packageName": "@hubspot/mcp-server@latest",
-    "category": "CRM & Sales",
-    "command": "npx",
-    "clients": [
-      "Claude Code",
-      "Claude Desktop",
-      "Cursor",
-      "Windsurf"
-    ],
-    "summary": "Official HubSpot CRM MCP server for searching contacts, companies, deal pipelines, and engagement notes.",
-    "updatedAt": "2026-12-30"
-  },
-  {
     "slug": "metabase",
     "ai0006Url": "https://ai0006.com/mcp/metabase",
     "name": "Metabase BI & SQL MCP",
@@ -1934,22 +1872,6 @@
     "updatedAt": "2026-12-30"
   },
   {
-    "slug": "sanity-studio",
-    "ai0006Url": "https://ai0006.com/mcp/sanity-studio",
-    "name": "Sanity CMS & GROQ MCP",
-    "packageName": "@sanity/mcp-server@latest",
-    "category": "CMS & Publishing",
-    "command": "npx",
-    "clients": [
-      "Claude Code",
-      "Cursor",
-      "Claude Desktop",
-      "Windsurf"
-    ],
-    "summary": "Official Sanity MCP server for inspecting document schemas, testing GROQ queries, and managing draft documents.",
-    "updatedAt": "2026-12-30"
-  },
-  {
     "slug": "google-analytics-ga4",
     "ai0006Url": "https://ai0006.com/mcp/google-analytics-ga4",
     "name": "Google Analytics 4 (GA4) MCP",
@@ -1963,22 +1885,6 @@
       "Windsurf"
     ],
     "summary": "Connect Google Analytics 4 traffic, landing-page engagement, and conversion funnels directly to Claude Code and Cursor.",
-    "updatedAt": "2026-12-30"
-  },
-  {
-    "slug": "google-search-console",
-    "ai0006Url": "https://ai0006.com/mcp/google-search-console",
-    "name": "Google Search Console MCP",
-    "packageName": "mcp-server-gsc@latest",
-    "category": "Analytics & SEO",
-    "command": "npx",
-    "clients": [
-      "Claude Code",
-      "Cursor",
-      "Claude Desktop",
-      "Windsurf"
-    ],
-    "summary": "Query Google Search Console impressions, CTR, rankings, and URL indexing status directly from AI coding agents.",
     "updatedAt": "2026-12-30"
   },
   {
@@ -2093,21 +1999,6 @@
     "updatedAt": "2026-12-25"
   },
   {
-    "slug": "playwright-mcp",
-    "ai0006Url": "https://ai0006.com/mcp/playwright-mcp",
-    "name": "Playwright MCP Server",
-    "packageName": "@playwright/mcp@latest",
-    "category": "Browser Automation & QA",
-    "command": "npx",
-    "clients": [
-      "Claude Code",
-      "Cursor",
-      "Claude Desktop"
-    ],
-    "summary": "Official Microsoft Playwright MCP setup guide with 3-client mcp.json switcher, optional env vars, headless Linux tips, and ENOENT troubleshooting.",
-    "updatedAt": "2026-12-25"
-  },
-  {
     "slug": "claude-mcp",
     "ai0006Url": "https://ai0006.com/mcp/claude-mcp",
     "name": "Claude MCP (Claude Code & Desktop Hub)",
@@ -2120,21 +2011,6 @@
       "Claude Desktop"
     ],
     "summary": "Unified Claude MCP setup guide covering Claude Code (`.mcp.json`), Claude Desktop (`claude_desktop_config.json`), and Cursor with one-click copy and troubleshooting.",
-    "updatedAt": "2026-12-25"
-  },
-  {
-    "slug": "github-mcp",
-    "ai0006Url": "https://ai0006.com/mcp/github-mcp",
-    "name": "GitHub MCP Server",
-    "packageName": "@modelcontextprotocol/server-github",
-    "category": "Git, Issues & PR Review",
-    "command": "npx",
-    "clients": [
-      "Claude Code",
-      "Cursor",
-      "Claude Desktop"
-    ],
-    "summary": "GitHub MCP Server setup guide with 3-client mcp.json switcher, Fine-grained PAT permissions table, and 403/401 error troubleshooting.",
     "updatedAt": "2026-12-25"
   },
   {

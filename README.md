@@ -7,7 +7,7 @@
 
 Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0**, **Global Intelligence**, **Open-Weight LLMs**), active **OpenRouter `:free` API endpoints**, and **trending MCP repositories**—maintained by **[ai0006.com](https://ai0006.com/)**.
 
-> **Snapshot:** `2026-12-30` · **Models Tracked:** `518` · **Leaderboards:** `11` · **Free Endpoints:** `18` · **MCP Servers:** `153`  
+> **Snapshot:** `2026-12-31` · **Models Tracked:** `516` · **Leaderboards:** `11` · **Free Endpoints:** `18` · **MCP Servers:** `145`  
 > **Zero-Fabrication Policy:** Every number comes from verified upstream records. Missing metrics are marked `N/A`. See [`METHODOLOGY.md`](./METHODOLOGY.md).
 
 ---
@@ -23,7 +23,7 @@ Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0*
 | **Free LLM API Radar** | Live OpenRouter `:free` endpoints + no-card provider reset rules | [https://ai0006.com/free-llm-api](https://ai0006.com/free-llm-api) |
 | **API Pricing Calculator** | Multi-model input/output token cost & monthly spend comparison | [https://ai0006.com/tools/llm-api-pricing-calculator](https://ai0006.com/tools/llm-api-pricing-calculator) |
 | **Local VRAM Calculator** | FP16 / Q8 / Q4 weights + KV cache + CUDA overhead GPU sizer | [https://ai0006.com/tools/vram-calculator](https://ai0006.com/tools/vram-calculator) |
-| **MCP Config Generator** | 153 MCP servers with Cursor / Claude Code / Windows `cmd /c` JSON | [https://ai0006.com/tools/mcp-config-generator](https://ai0006.com/tools/mcp-config-generator) |
+| **MCP Config Generator** | 145 MCP servers with Cursor / Claude Code / Windows `cmd /c` JSON | [https://ai0006.com/tools/mcp-config-generator](https://ai0006.com/tools/mcp-config-generator) |
 | **Claude Code Config Builder** | Least-privilege `.claude/settings.json` deny rules & `CLAUDE.md` templates | [https://ai0006.com/tools/claude-code-config](https://ai0006.com/tools/claude-code-config) |
 | **AI Chat Playground** | Side-by-side multi-model prompt cost & latency comparator | [https://ai0006.com/tools/ai-chat-playground](https://ai0006.com/tools/ai-chat-playground) |
 
@@ -93,20 +93,20 @@ See the complete live-synced guide in **[`awesome-free-llm-api.md`](./awesome-fr
 
 ## Trending GitHub MCP Repositories (Top 10)
 
-Full 30-repo JSON in [`data/mcp-trending.json`](./data/mcp-trending.json) · Interactive MCP Directory (143 presets) at **[ai0006.com/mcp](https://ai0006.com/mcp)**:
+Full 30-repo JSON in [`data/mcp-trending.json`](./data/mcp-trending.json) · Interactive MCP Directory (145 presets) at **[ai0006.com/mcp](https://ai0006.com/mcp)**:
 
 | Repository | Stars | Language | Summary |
 | :--- | ---: | :---: | :--- |
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 216,035 | TypeScript | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. |
-| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 111,084 | Python | 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev |
-| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 110,420 | TypeScript | An open-source AI agent that brings the power of Gemini directly into your terminal. |
-| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 96,524 | TypeScript | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 88,938 | Python | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
-| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 85,685 | TypeScript | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Code |
-| [upstash/context7](https://github.com/upstash/context7) | 67,159 | TypeScript | Context7 Platform -- Up-to-date docs for AI agents |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 65,002 | TypeScript | Chrome DevTools for coding agents |
-| [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | 64,994 | TypeScript | Open-source MCP server repository (TypeScript) on GitHub. |
-| [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 50,489 | C | Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection. |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 216,080 | TypeScript | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. |
+| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 111,137 | Python | 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 110,453 | TypeScript | An open-source AI agent that brings the power of Gemini directly into your terminal. |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 96,578 | TypeScript | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 89,036 | Python | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
+| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 85,747 | TypeScript | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Code |
+| [upstash/context7](https://github.com/upstash/context7) | 67,180 | TypeScript | Context7 Platform -- Up-to-date docs for AI agents |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 65,021 | TypeScript | Chrome DevTools for coding agents |
+| [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | 65,006 | TypeScript | Open-source MCP server repository (TypeScript) on GitHub. |
+| [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 50,500 | C | Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection. |
 
 ---
 
@@ -122,8 +122,8 @@ Consume directly from `data/`:
 - `data/free-models.json` — 18 active OpenRouter free endpoints
 - `data/free-api-catalog.json` — Curated no-card free-tier provider reset rules
 - `data/mcp-trending.json` — Top 30 trending GitHub MCP repositories
-- `data/models-pricing.json` — 518 models pricing, context, and benchmark metadata
-- `data/mcp-servers-index.json` — 153 MCP server presets
+- `data/models-pricing.json` — 516 models pricing, context, and benchmark metadata
+- `data/mcp-servers-index.json` — 145 MCP server presets
 
 ## Embed Live Shields.io Badges
 
