@@ -7,7 +7,7 @@
 
 Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0**, **Global Intelligence**, **Open-Weight LLMs**), active **OpenRouter `:free` API endpoints**, and **trending MCP repositories**—maintained by **[ai0006.com](https://ai0006.com/)**.
 
-> **Snapshot:** `2026-12-31` · **Models Tracked:** `516` · **Leaderboards:** `12` · **Free Endpoints:** `18` · **MCP Servers:** `160` · **AI Tools:** `556` · **Comparisons:** `380` · **Alternatives:** `188` · **Interactive Tools:** `24`  
+> **Snapshot:** `2026-12-31` · **Models Tracked:** `516` · **Leaderboards:** `12` · **Free Endpoints:** `18` · **MCP Servers:** `160` · **AI Tools:** `556` · **Comparisons:** `380` · **Alternatives:** `248` · **Interactive Tools:** `24`  
 > **Zero-Fabrication Policy:** Every number comes from verified upstream records. Missing metrics are marked `N/A`. See [`METHODOLOGY.md`](./METHODOLOGY.md).
 
 ---
@@ -33,7 +33,7 @@ Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0*
 | **Live SVG Badges Builder** | Auto-updating SVG badges for GitHub READMEs (`:free` API & model specs) | [ai0006.com/badges](https://ai0006.com/badges) |
 | **AI News & Model Updates** | Daily verified LLM releases, API price cuts & benchmark updates | [ai0006.com/ai-news](https://ai0006.com/ai-news) |
 | **AI Opportunities & Blueprints** | Costed AI agency, micro-SaaS & workflow automation opportunity directory | [ai0006.com/opportunities](https://ai0006.com/opportunities) |
-| **AI Tools & Alternatives Hub** | 556 curated AI tools, 380 head-to-head comparisons & 188 alternatives guides | [ai0006.com/ai-tools](https://ai0006.com/ai-tools) |
+| **AI Tools & Alternatives Hub** | 556 curated AI tools, 380 head-to-head comparisons & 248 alternatives guides | [ai0006.com/ai-tools](https://ai0006.com/ai-tools) |
 
 ---
 
