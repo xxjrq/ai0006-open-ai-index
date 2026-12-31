@@ -2756,5 +2756,325 @@
     ],
     "summary": "Official WordPress MCP Adapter repository (WordPress/mcp-adapter) exposing WordPress abilities, posts, and site workflows through standardized MCP transports via PHP/WP-CLI plugin setup (no npm package).",
     "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "azure-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/azure-mcp",
+    "name": "Azure MCP Server",
+    "packageName": "@azure/mcp",
+    "category": "Cloud & DevOps",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Microsoft Azure MCP server (@azure/mcp, beta) connecting coding agents to Azure subscriptions, storage, App Service, Key Vault metadata, Monitor logs, and Cosmos DB diagnostics.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "gcp-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/gcp-mcp",
+    "name": "Google Cloud (gcloud) MCP",
+    "packageName": "@google-cloud/gcloud-mcp",
+    "category": "Cloud & DevOps",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Google Cloud MCP server (@google-cloud/gcloud-mcp) wrapping local `gcloud` CLI workflows so coding agents inspect GCP projects, Cloud Run services, IAM metadata, and logs safely.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "dynatrace-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/dynatrace-mcp",
+    "name": "Dynatrace MCP",
+    "packageName": "@dynatrace-oss/dynatrace-mcp-server",
+    "category": "Observability & Ops",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Dynatrace open-source MCP server (@dynatrace-oss/dynatrace-mcp-server) letting SREs inspect active problems, distributed traces, vulnerabilities, and DQL log queries directly inside coding agents.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "cloudinary-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/cloudinary-mcp",
+    "name": "Cloudinary Asset MCP",
+    "packageName": "@cloudinary/asset-management",
+    "category": "Media & Video",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Cloudinary asset-management MCP server (@cloudinary/asset-management) enabling agents to search folders, inspect metadata, organize tags, and check delivery assets inside Cloudinary media libraries.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "mapbox-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/mapbox-mcp",
+    "name": "Mapbox MCP Server",
+    "packageName": "@mapbox/mcp-server",
+    "category": "Maps & Geo",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Mapbox MCP server (@mapbox/mcp-server) providing coding agents and location apps access to geocoding, directions, isochrones, matrix travel times, and place-search APIs.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "directus-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/directus-mcp",
+    "name": "Directus Content MCP",
+    "packageName": "@directus/content-mcp",
+    "category": "CMS & Publishing",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Directus MCP package (@directus/content-mcp) letting AI assistants inspect collections, query relational content items, and draft CMS updates via scoped Directus API roles.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "expo-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/expo-mcp",
+    "name": "Expo MCP",
+    "packageName": "expo-mcp",
+    "category": "Developer & Framework Tools",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Expo local MCP capabilities server (expo-mcp) connecting coding agents to React Native Expo projects, dev tools, docs grounding, and mobile verification workflows.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "shadcn-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/shadcn-mcp",
+    "name": "shadcn/ui MCP",
+    "packageName": "shadcn",
+    "category": "Design & UI",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official shadcn/ui MCP server mode built straight into the `shadcn` CLI (`npx -y shadcn@latest mcp`), enabling coding agents to browse, search, and install registry components accurately.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "coolify-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/coolify-mcp",
+    "name": "Coolify MCP",
+    "packageName": "@masonator/coolify-mcp",
+    "category": "Cloud & Deploy",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Popular community Coolify MCP server (@masonator/coolify-mcp) letting self-hosters inspect VPS applications, container status, deployment logs, and service configs from coding agents.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "openapi-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/openapi-mcp",
+    "name": "OpenAPI MCP Server",
+    "packageName": "@ivotoby/openapi-mcp-server",
+    "category": "Developer & Framework Tools",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Open-source OpenAPI-to-MCP bridge (@ivotoby/openapi-mcp-server) turning any documented REST OpenAPI specification into live callable MCP tools without authoring bespoke wrapper code.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "graphql-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/graphql-mcp",
+    "name": "GraphQL MCP Server",
+    "packageName": "mcp-graphql",
+    "category": "Developer & Framework Tools",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Open-source GraphQL MCP bridge (mcp-graphql) allowing AI assistants to introspect GraphQL schemas and run controlled read-only queries against APIs with mutation guardrails.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "mcp-inspector",
+    "ai0006Url": "https://ai0006.com/mcp/mcp-inspector",
+    "name": "MCP Inspector",
+    "packageName": "@modelcontextprotocol/inspector",
+    "category": "Developer & Framework Tools",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official interactive debugging workbench (@modelcontextprotocol/inspector) from the MCP maintainers for testing tools, resources, prompts, OAuth flows, and JSON-RPC frames on any MCP server.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "microsoft-learn-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/microsoft-learn-mcp",
+    "name": "Microsoft Learn MCP",
+    "packageName": null,
+    "category": "Live Docs & SDKs",
+    "command": null,
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Microsoft Learn remote MCP server (MicrosoftDocs/mcp) grounding AI coding agents in authoritative, up-to-date Azure, .NET, TypeScript, and Microsoft documentation without local installs.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "semgrep-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/semgrep-mcp",
+    "name": "Semgrep MCP",
+    "packageName": null,
+    "category": "Security & Secrets",
+    "command": null,
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Semgrep MCP server (semgrep/mcp) giving coding agents deterministic SAST security scanning over generated diffs to catch injections, SSRF, and unsafe auth patterns before PR review.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "trivy-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/trivy-mcp",
+    "name": "Trivy MCP",
+    "packageName": null,
+    "category": "Security & Secrets",
+    "command": null,
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Aqua Security Trivy MCP integration (aquasecurity/trivy-mcp) empowering agents to scan container images, lockfiles, Kubernetes YAML, and Terraform configs for CVEs and misconfigurations.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "k6-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/k6-mcp",
+    "name": "Grafana k6 MCP",
+    "packageName": null,
+    "category": "Observability & QA",
+    "command": null,
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Grafana k6 MCP server (grafana/mcp-k6) helping developers validate, author, and run performance load tests against owned staging APIs straight from coding agents.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "okta-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/okta-mcp",
+    "name": "Okta MCP Server",
+    "packageName": null,
+    "category": "Security & Secrets",
+    "command": null,
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Okta MCP server (okta/okta-mcp-server) letting IT/security teams inspect users, groups, app assignments, and system logs inside authorized Okta tenants via Python setup.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "neo4j-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/neo4j-mcp",
+    "name": "Neo4j Graph MCP",
+    "packageName": null,
+    "category": "Vector DB & RAG",
+    "command": null,
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Neo4j contributor MCP suite (neo4j-contrib/mcp-neo4j) connecting coding agents and GraphRAG assistants to Cypher queries, schema inspection, and persistent graph memory.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "chroma-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/chroma-mcp",
+    "name": "Chroma Vector MCP",
+    "packageName": null,
+    "category": "Vector DB & RAG",
+    "command": null,
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Chroma MCP server (chroma-core/chroma-mcp) enabling AI assistants to create, filter, inspect, and query local or hosted Chroma embedding collections via Python/`uvx`.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "razorpay-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/razorpay-mcp",
+    "name": "Razorpay MCP Server",
+    "packageName": null,
+    "category": "Payments & Billing",
+    "command": null,
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Razorpay MCP server (razorpay/razorpay-mcp-server) providing AI assistants safe test-mode access to orders, payment links, invoices, and webhook payloads for Indian/global commerce apps.",
+    "updatedAt": "2026-12-31"
   }
 ]

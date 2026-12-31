@@ -21,11 +21,11 @@
     }
   ],
   "counts": {
-    "modelsTotal": 516,
-    "modelsIndexable": 489,
+    "modelsTotal": 513,
+    "modelsIndexable": 486,
     "freeModelsLive": 18,
     "leaderboards": 12,
-    "mcpServers": 180,
+    "mcpServers": 200,
     "githubMcpTrending": 30,
     "hfTrending": 25,
     "comparisons": 405,
