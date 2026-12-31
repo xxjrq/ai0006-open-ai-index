@@ -17,10 +17,13 @@ Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0*
 | Resource | What It Solves | Live URL |
 | :--- | :--- | :--- |
 | **Coding LLM Leaderboard** | Terminal-Bench 4.0 autonomous CLI scores, `tok/s` speed, and $/1M pricing | [https://ai0006.com/rankings/coding-agent-models](https://ai0006.com/rankings/coding-agent-models) |
+| **LLM Pareto Frontier Hub** | Cost-vs-intelligence & coding efficiency frontier across live OpenRouter models | [https://ai0006.com/rankings/pareto-frontier](https://ai0006.com/rankings/pareto-frontier) |
+| **Batch API Savings Index** | Live OpenRouter `:batch` vs. real-time $/1M discounts & token savings | [https://ai0006.com/rankings/batch-api-savings](https://ai0006.com/rankings/batch-api-savings) |
+| **Local LLM Hardware Matrix** | VRAM envelopes, quantization sizing & GPU hardware fit for open-weight models | [https://ai0006.com/rankings/local-llm-hardware](https://ai0006.com/rankings/local-llm-hardware) |
 | **Free LLM API Radar** | Live OpenRouter `:free` endpoints + no-card provider reset rules | [https://ai0006.com/free-llm-api](https://ai0006.com/free-llm-api) |
 | **API Pricing Calculator** | Multi-model input/output token cost & monthly spend comparison | [https://ai0006.com/tools/llm-api-pricing-calculator](https://ai0006.com/tools/llm-api-pricing-calculator) |
 | **Local VRAM Calculator** | FP16 / Q8 / Q4 weights + KV cache + CUDA overhead GPU sizer | [https://ai0006.com/tools/vram-calculator](https://ai0006.com/tools/vram-calculator) |
-| **MCP Config Generator** | 143 MCP servers with Cursor / Claude Code / Windows `cmd /c` JSON | [https://ai0006.com/tools/mcp-config-generator](https://ai0006.com/tools/mcp-config-generator) |
+| **MCP Config Generator** | 153 MCP servers with Cursor / Claude Code / Windows `cmd /c` JSON | [https://ai0006.com/tools/mcp-config-generator](https://ai0006.com/tools/mcp-config-generator) |
 | **Claude Code Config Builder** | Least-privilege `.claude/settings.json` deny rules & `CLAUDE.md` templates | [https://ai0006.com/tools/claude-code-config](https://ai0006.com/tools/claude-code-config) |
 | **AI Chat Playground** | Side-by-side multi-model prompt cost & latency comparator | [https://ai0006.com/tools/ai-chat-playground](https://ai0006.com/tools/ai-chat-playground) |
 
