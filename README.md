@@ -7,7 +7,7 @@
 
 Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0**, **Global Intelligence**, **Open-Weight LLMs**), active **OpenRouter `:free` API endpoints**, and **trending MCP repositories**—maintained by **[ai0006.com](https://ai0006.com/)**.
 
-> **Snapshot:** `2026-12-31` · **Models Tracked:** `516` · **Leaderboards:** `12` · **Free Endpoints:** `18` · **MCP Servers:** `160` · **AI Tools:** `456` · **Comparisons:** `300` · **Alternatives:** `188`  
+> **Snapshot:** `2026-12-31` · **Models Tracked:** `516` · **Leaderboards:** `12` · **Free Endpoints:** `18` · **MCP Servers:** `160` · **AI Tools:** `556` · **Comparisons:** `380` · **Alternatives:** `188` · **Interactive Tools:** `24`  
 > **Zero-Fabrication Policy:** Every number comes from verified upstream records. Missing metrics are marked `N/A`. See [`METHODOLOGY.md`](./METHODOLOGY.md).
 
 ---
@@ -27,10 +27,13 @@ Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0*
 | **Claude Code Config Builder** | Least-privilege `.claude/settings.json` deny rules & `CLAUDE.md` templates | [ai0006.com/tools/claude-code-config](https://ai0006.com/tools/claude-code-config) |
 | **AI Chat Playground** | Side-by-side multi-model prompt cost & latency comparator | [ai0006.com/tools/ai-chat-playground](https://ai0006.com/tools/ai-chat-playground) |
 | **AI PPT Generator** | Structured slide outline builder with instant `.pptx` PowerPoint export | [ai0006.com/tools/ai-ppt-generator](https://ai0006.com/tools/ai-ppt-generator) |
+| **AI Subscription vs API Calculator** | Compare $20/mo ChatGPT/Claude subscriptions vs. pay-as-you-go token API spend | [ai0006.com/tools/ai-subscription-vs-api-calculator](https://ai0006.com/tools/ai-subscription-vs-api-calculator) |
+| **MCP Error Troubleshooter** | Interactive diagnostics for `ENOENT`, Windows `cmd /c`, and stdio/SSE MCP errors | [ai0006.com/tools/mcp-error-troubleshooter](https://ai0006.com/tools/mcp-error-troubleshooter) |
+| **OpenRouter Free Quota Planner** | Plan daily `:free` request budgets across 18 live OpenRouter & no-card pools | [ai0006.com/tools/openrouter-free-quota-planner](https://ai0006.com/tools/openrouter-free-quota-planner) |
 | **Live SVG Badges Builder** | Auto-updating SVG badges for GitHub READMEs (`:free` API & model specs) | [ai0006.com/badges](https://ai0006.com/badges) |
 | **AI News & Model Updates** | Daily verified LLM releases, API price cuts & benchmark updates | [ai0006.com/ai-news](https://ai0006.com/ai-news) |
 | **AI Opportunities & Blueprints** | Costed AI agency, micro-SaaS & workflow automation opportunity directory | [ai0006.com/opportunities](https://ai0006.com/opportunities) |
-| **AI Tools & Alternatives Hub** | 456 curated AI tools, 300 head-to-head comparisons & 188 alternatives guides | [ai0006.com/ai-tools](https://ai0006.com/ai-tools) |
+| **AI Tools & Alternatives Hub** | 556 curated AI tools, 380 head-to-head comparisons & 188 alternatives guides | [ai0006.com/ai-tools](https://ai0006.com/ai-tools) |
 
 ---
 
