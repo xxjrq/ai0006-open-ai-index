@@ -2436,5 +2436,325 @@
     ],
     "summary": "Official Doist Todoist MCP server (`@doist/todoist-mcp` v14+ on npm and live OAuth remote endpoint `https://ai.todoist.net/mcp`) for creating, querying, and completing tasks safely.",
     "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "salesforce-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/salesforce-mcp",
+    "name": "Salesforce MCP",
+    "packageName": "@salesforce/mcp",
+    "category": "CRM & Sales",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Salesforce DX MCP server (@salesforce/mcp) letting coding agents inspect metadata, run SOQL checks, manage scratch orgs, and assist Apex/LWC workflows via Salesforce CLI auth.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "auth0-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/auth0-mcp",
+    "name": "Auth0 MCP",
+    "packageName": "@auth0/auth0-mcp-server",
+    "category": "Security & Secrets",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Auth0 MCP server (@auth0/auth0-mcp-server, beta) enabling developers to inspect applications, APIs, Actions, and logs inside Auth0 tenants straight from coding agents.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "postman-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/postman-mcp",
+    "name": "Postman MCP",
+    "packageName": "@postman/postman-mcp-server",
+    "category": "Developer & Framework Tools",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Postman MCP server (@postman/postman-mcp-server) giving AI coding agents structured access to Postman workspaces, collections, OpenAPI specs, and test environments.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "digitalocean-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/digitalocean-mcp",
+    "name": "DigitalOcean MCP",
+    "packageName": "@digitalocean/mcp",
+    "category": "Cloud & DevOps",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official DigitalOcean MCP server (@digitalocean/mcp) connecting coding agents to App Platform deployments, Droplets, managed databases, DNS, and cloud diagnostics.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "paddle-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/paddle-mcp",
+    "name": "Paddle MCP",
+    "packageName": "@paddle/paddle-mcp",
+    "category": "Payments & Billing",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Paddle Billing MCP server (@paddle/paddle-mcp) helping SaaS developers query products, prices, subscriptions, transactions, and webhook test objects inside coding agents.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "xero-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/xero-mcp",
+    "name": "Xero MCP",
+    "packageName": "@xeroapi/xero-mcp-server",
+    "category": "Finance & Ops",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Xero MCP server (@xeroapi/xero-mcp-server) letting authorized finance-ops tools inspect accounts, invoices, contacts, and profit-and-loss summaries cleanly.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "square-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/square-mcp",
+    "name": "Square MCP",
+    "packageName": "square-mcp-server",
+    "category": "Commerce & Payments",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Square MCP server (square-mcp-server) providing AI assistants typed access to Square Catalog, Orders, Inventory, Customers, and Payments APIs with sandbox toggles.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "brightdata-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/brightdata-mcp",
+    "name": "Bright Data MCP",
+    "packageName": "@brightdata/mcp",
+    "category": "Web & Scraping",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Bright Data MCP server (@brightdata/mcp) equipping AI agents with managed public-web search, clean Markdown fetching, and structured extraction tooling.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "perplexity-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/perplexity-mcp",
+    "name": "Perplexity MCP",
+    "packageName": "@perplexity-ai/mcp-server",
+    "category": "Web & Search",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Perplexity MCP server (@perplexity-ai/mcp-server) connecting coding agents and desktops directly to real-time cited web search, reasoning, and deep research endpoints.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "jina-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/jina-mcp",
+    "name": "Jina AI MCP",
+    "packageName": "jina-mcp-tools",
+    "category": "Web & Research",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Jina AI MCP server (jina-mcp-tools) exposing clean URL-to-Markdown reading, web search, and parallel research helpers built for RAG and coding agents.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "postmark-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/postmark-mcp",
+    "name": "Postmark MCP",
+    "packageName": "@activecampaign/postmark-mcp",
+    "category": "Marketing & Email",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Postmark MCP server (@activecampaign/postmark-mcp) letting assistants inspect templates, delivery stats, and test transactional emails via verified Postmark server streams.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "adyen-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/adyen-mcp",
+    "name": "Adyen MCP",
+    "packageName": "@adyen/mcp",
+    "category": "Payments & Billing",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Adyen MCP server (@adyen/mcp) integrating payment-integration diagnostics, checkout test sessions, and merchant API configuration queries directly into coding agents.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "xcodebuild-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/xcodebuild-mcp",
+    "name": "XcodeBuildMCP",
+    "packageName": "xcodebuildmcp",
+    "category": "AI Coding & Agents",
+    "command": "npx",
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Popular macOS MCP server (xcodebuildmcp) empowering coding agents to build, test, launch iOS/macOS simulators, inspect logs, and capture simulator UI screenshots natively.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "serena-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/serena-mcp",
+    "name": "Serena MCP",
+    "packageName": null,
+    "category": "AI Coding & Agents",
+    "command": null,
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "High-demand open-source semantic coding MCP toolkit (oraios/serena) giving LLM agents IDE-grade LSP symbol lookup, references, and targeted edits across large repositories. No official npm package—run via documented Python/uvx setup.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "blender-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/blender-mcp",
+    "name": "Blender MCP",
+    "packageName": null,
+    "category": "Game Dev & 3D",
+    "command": null,
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Viral community Blender MCP integration (ahujasid/blender-mcp) bridging local Blender 3D scenes with AI assistants for mesh inspection, lighting tweaks, and Python `bpy` scripting. Runs via Python/`uvx` plus a Blender addon (no npm package).",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "elevenlabs-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/elevenlabs-mcp",
+    "name": "ElevenLabs MCP",
+    "packageName": null,
+    "category": "Media & Video",
+    "command": null,
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official ElevenLabs MCP server (elevenlabs/elevenlabs-mcp) letting AI assistants synthesize speech, inspect voices, generate sound effects, and manage conversational audio agents via Python/`uvx` (no npm package).",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "meta-ads-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/meta-ads-mcp",
+    "name": "Meta Ads MCP",
+    "packageName": null,
+    "category": "Marketing & Analytics",
+    "command": null,
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "High-search Meta Ads MCP server (pipeboard-co/meta-ads-mcp) enabling marketers and analysts to query Facebook/Instagram campaign metrics, ad sets, and spend diagnostics conversationally. Verify hosted vs Python setup in GitHub.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "quickbooks-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/quickbooks-mcp",
+    "name": "QuickBooks Online MCP",
+    "packageName": null,
+    "category": "Finance & Ops",
+    "command": null,
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official Intuit QuickBooks Online MCP server repository (intuit/quickbooks-online-mcp-server) providing OAuth-scoped access to sandbox accounting customers, invoices, and reports. Built from official GitHub source (no npm package assumed).",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "sonarqube-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/sonarqube-mcp",
+    "name": "SonarQube MCP",
+    "packageName": null,
+    "category": "Observability & QA",
+    "command": null,
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official SonarSource SonarQube MCP server (SonarSource/sonarqube-mcp-server) letting coding agents query quality gates, code smells, security hotspots, and remediation context directly from SonarQube or SonarCloud via Docker/JVM.",
+    "updatedAt": "2026-12-31"
+  },
+  {
+    "slug": "wordpress-mcp",
+    "ai0006Url": "https://ai0006.com/mcp/wordpress-mcp",
+    "name": "WordPress MCP Adapter",
+    "packageName": null,
+    "category": "CMS & Publishing",
+    "command": null,
+    "clients": [
+      "Claude Code",
+      "Cursor",
+      "Claude Desktop",
+      "Windsurf"
+    ],
+    "summary": "Official WordPress MCP Adapter repository (WordPress/mcp-adapter) exposing WordPress abilities, posts, and site workflows through standardized MCP transports via PHP/WP-CLI plugin setup (no npm package).",
+    "updatedAt": "2026-12-31"
   }
 ]
