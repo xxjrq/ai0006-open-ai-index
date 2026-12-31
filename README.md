@@ -7,7 +7,7 @@
 
 Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0**, **Global Intelligence**, **Open-Weight LLMs**), active **OpenRouter `:free` API endpoints**, and **trending MCP repositories**—maintained by **[ai0006.com](https://ai0006.com/)**.
 
-> **Snapshot:** `2026-12-31` · **Models Tracked:** `516` (`489` indexable) · **Leaderboards:** `12` · **Free Endpoints:** `18` · **MCP Servers:** `180` · **AI Tools:** `556` · **Comparisons:** `405` · **Alternatives:** `268` · **Interactive Tools:** `26` · **AI Opportunities:** `60` · **HF Trending:** `25`  
+> **Snapshot:** `2026-12-31` · **Models Tracked:** `516` (`489` indexable) · **Leaderboards:** `12` · **Free Endpoints:** `18` · **MCP Servers:** `180` · **AI Tools:** `556` · **Comparisons:** `405` · **Alternatives:** `268` · **Use-Case Guides:** `120` · **Interactive Tools:** `26` · **AI Opportunities:** `60` · **HF Trending:** `25`  
 > **Zero-Fabrication Policy:** Every number comes from verified upstream records. Missing metrics are marked `N/A`. See [`METHODOLOGY.md`](./METHODOLOGY.md).
 
 ---
@@ -38,6 +38,7 @@ Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0*
 | **AI Tools & Alternatives Hub** | 556 curated AI tools, 405 head-to-head comparisons & 268 alternatives guides | [ai0006.com/ai-tools](https://ai0006.com/ai-tools) |
 | **Head-to-Head Stack Comparisons** | 405 coding/agent/model comparisons (e.g. [Windsurf vs Cline](https://ai0006.com/compare/windsurf-vs-cline), [LangGraph vs CrewAI](https://ai0006.com/compare/langgraph-vs-crewai)) | [ai0006.com/compare](https://ai0006.com/compare) |
 | **AI & Open-Source Alternatives** | 268 stack migration guides (e.g. [Pydantic AI Alternatives](https://ai0006.com/alternatives/pydantic-ai), [llama.cpp Alternatives](https://ai0006.com/alternatives/llama-cpp)) | [ai0006.com/alternatives](https://ai0006.com/alternatives) |
+| **Best AI Use-Case Guides** | 120 curated workflow stacks (e.g. [Voice Agents for Customer Support](https://ai0006.com/best/ai-voice-agents-customer-support), [MCP Servers for DevOps](https://ai0006.com/best/mcp-servers-for-devops)) | [ai0006.com/best](https://ai0006.com/best) |
 
 ---
 
