@@ -7,7 +7,7 @@
 
 Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0**, **Global Intelligence**, **Open-Weight LLMs**), active **OpenRouter `:free` API endpoints**, and **trending MCP repositories**—maintained by **[ai0006.com](https://ai0006.com/)**.
 
-> **Snapshot:** `2026-12-31` · **Models Tracked:** `516` (`489` indexable) · **Leaderboards:** `12` · **Free Endpoints:** `18` · **MCP Servers:** `180` · **AI Tools:** `556` · **Comparisons:** `405` · **Alternatives:** `268` · **Use-Case Guides:** `120` · **Coding Rules:** `144` · **Glossary Terms:** `200` · **Interactive Tools:** `26` · **AI Opportunities:** `60` · **HF Trending:** `25`  
+> **Snapshot:** `2026-12-31` · **Models Tracked:** `516` (`489` indexable) · **Leaderboards:** `12` · **Free Endpoints:** `18` · **MCP Servers:** `180` · **AI Tools:** `556` · **Comparisons:** `405` · **Alternatives:** `268` · **Use-Case Guides:** `120` · **Coding Rules:** `144` · **Glossary Terms:** `200` · **Prompts:** `80` · **Interactive Tools:** `26` · **AI Opportunities:** `60` · **HF Trending:** `25`  
 > **Zero-Fabrication Policy:** Every number comes from verified upstream records. Missing metrics are marked `N/A`. See [`METHODOLOGY.md`](./METHODOLOGY.md).
 
 ---
@@ -41,6 +41,7 @@ Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0*
 | **Best AI Use-Case Guides** | 120 curated workflow stacks (e.g. [Voice Agents for Customer Support](https://ai0006.com/best/ai-voice-agents-customer-support), [MCP Servers for DevOps](https://ai0006.com/best/mcp-servers-for-devops)) | [ai0006.com/best](https://ai0006.com/best) |
 | **AI Coding Rules & CLAUDE.md** | 144 Cursor / Claude Code / Windsurf rules (e.g. [MCP Server TypeScript SDK](https://ai0006.com/rules/mcp-server-typescript-sdk), [Claude Code Monorepo CLAUDE.md](https://ai0006.com/rules/claude-code-monorepo-claudemd)) | [ai0006.com/rules](https://ai0006.com/rules) |
 | **AI Engineering Glossary** | 200 technical concepts & specs (e.g. [BYOK Architecture](https://ai0006.com/glossary/byok-architecture), [llms.txt Standard](https://ai0006.com/glossary/llms-txt-standard)) | [ai0006.com/glossary](https://ai0006.com/glossary) |
+| **AI Prompts Library** | 80 developer, coding & workflow prompt templates | [ai0006.com/prompts](https://ai0006.com/prompts) |
 
 ---
 
