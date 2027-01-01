@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "syncedAt": "2026-12-31T01:41:03.282Z",
   "siteUrl": "https://ai0006.com",
   "repository": "xxjrq/ai0006-open-ai-index",
@@ -21,7 +21,7 @@
     }
   ],
   "counts": {
-    "modelsTotal": 513,
+    "modelsTotal": 514,
     "modelsIndexable": 486,
     "freeModelsLive": 18,
     "leaderboards": 12,
@@ -29,7 +29,7 @@
     "githubMcpTrending": 30,
     "hfTrending": 25,
     "comparisons": 430,
-    "alternatives": 268,
+    "alternatives": 290,
     "useCases": 120,
     "codingRules": 144,
     "prompts": 80,

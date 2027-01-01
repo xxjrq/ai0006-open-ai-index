@@ -7,7 +7,7 @@
 
 Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0**, **Global Intelligence**, **Open-Weight LLMs**), active **OpenRouter `:free` API endpoints**, and **trending MCP repositories**—maintained by **[ai0006.com](https://ai0006.com/)**.
 
-> **Snapshot:** `2026-12-31` · **Models Tracked:** `513` (`486` indexable) · **Leaderboards:** `12` · **Free Endpoints:** `18` · **MCP Servers:** `200` · **AI Tools:** `581` · **Comparisons:** `430` · **Alternatives:** `268` · **Use-Case Guides:** `120` · **Coding Rules:** `144` · **Glossary Terms:** `200` · **Prompts:** `80` · **Interactive Tools:** `26` · **AI Opportunities:** `60` · **HF Trending:** `25`  
+> **Snapshot:** `2027-01-01` · **Models Tracked:** `514` (`486` indexable) · **Leaderboards:** `12` · **Free Endpoints:** `18` · **MCP Servers:** `200` · **AI Tools:** `581` · **Comparisons:** `430` · **Alternatives:** `290` · **Use-Case Guides:** `120` · **Coding Rules:** `144` · **Glossary Terms:** `200` · **Prompts:** `80` · **Interactive Tools:** `26` · **AI Opportunities:** `60` · **HF Trending:** `25`  
 > **Zero-Fabrication Policy:** Every number comes from verified upstream records. Missing metrics are marked `N/A`. See [`METHODOLOGY.md`](./METHODOLOGY.md).
 
 ---
@@ -35,9 +35,9 @@ Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0*
 | **Live SVG Badges Builder** | Auto-updating SVG badges for GitHub READMEs (`:free` API & model specs) | [ai0006.com/badges](https://ai0006.com/badges) |
 | **AI News & Model Updates** | Daily verified LLM releases, API price cuts & benchmark updates | [ai0006.com/ai-news](https://ai0006.com/ai-news) |
 | **AI Opportunities & Blueprints** | 60 bilingual AI agency, micro-SaaS & workflow automation opportunity blueprints ([ZH-CN](https://ai0006.com/zh-cn/opportunities)) | [ai0006.com/opportunities](https://ai0006.com/opportunities) |
-| **AI Tools & Alternatives Hub** | 581 curated AI tools (e.g. [Serena](https://ai0006.com/ai-tools/serena), [Context7](https://ai0006.com/ai-tools/context7)), 430 comparisons & 268 alternatives | [ai0006.com/ai-tools](https://ai0006.com/ai-tools) |
+| **AI Tools & Alternatives Hub** | 581 curated AI tools (e.g. [Serena](https://ai0006.com/ai-tools/serena), [Context7](https://ai0006.com/ai-tools/context7)), 430 comparisons & 290 alternatives | [ai0006.com/ai-tools](https://ai0006.com/ai-tools) |
 | **Head-to-Head Stack Comparisons** | 430 coding/agent/model comparisons (e.g. [Smithery vs Glama](https://ai0006.com/compare/smithery-vs-glama), [TensorZero vs LiteLLM](https://ai0006.com/compare/tensorzero-vs-litellm), [Windsurf vs Cline](https://ai0006.com/compare/windsurf-vs-cline), [LangGraph vs CrewAI](https://ai0006.com/compare/langgraph-vs-crewai)) | [ai0006.com/compare](https://ai0006.com/compare) |
-| **AI & Open-Source Alternatives** | 268 stack migration guides (e.g. [Pydantic AI Alternatives](https://ai0006.com/alternatives/pydantic-ai), [llama.cpp Alternatives](https://ai0006.com/alternatives/llama-cpp)) | [ai0006.com/alternatives](https://ai0006.com/alternatives) |
+| **AI & Open-Source Alternatives** | 290 stack migration guides (e.g. [Pydantic AI Alternatives](https://ai0006.com/alternatives/pydantic-ai), [llama.cpp Alternatives](https://ai0006.com/alternatives/llama-cpp)) | [ai0006.com/alternatives](https://ai0006.com/alternatives) |
 | **Best AI Use-Case Guides** | 120 curated workflow stacks (e.g. [Voice Agents for Customer Support](https://ai0006.com/best/ai-voice-agents-customer-support), [MCP Servers for DevOps](https://ai0006.com/best/mcp-servers-for-devops)) | [ai0006.com/best](https://ai0006.com/best) |
 | **AI Coding Rules & CLAUDE.md** | 144 Cursor / Claude Code / Windsurf rules (e.g. [MCP Server TypeScript SDK](https://ai0006.com/rules/mcp-server-typescript-sdk), [Claude Code Monorepo CLAUDE.md](https://ai0006.com/rules/claude-code-monorepo-claudemd)) | [ai0006.com/rules](https://ai0006.com/rules) |
 | **AI Engineering Glossary** | 200 technical concepts & specs (e.g. [BYOK Architecture](https://ai0006.com/glossary/byok-architecture), [llms.txt Standard](https://ai0006.com/glossary/llms-txt-standard)) | [ai0006.com/glossary](https://ai0006.com/glossary) |
@@ -138,7 +138,7 @@ Consume directly from `data/`:
 - `data/free-models.json` — 18 active OpenRouter free endpoints
 - `data/free-api-catalog.json` — Curated no-card free-tier provider reset rules
 - `data/mcp-trending.json` — Top 30 trending GitHub MCP repositories
-- `data/models-pricing.json` — 513 models pricing, context, and benchmark metadata
+- `data/models-pricing.json` — 514 models pricing, context, and benchmark metadata
 - `data/mcp-servers-index.json` — 200 MCP server presets
 
 ### Live Changelogs, Badges & Hubs on ai0006.com
