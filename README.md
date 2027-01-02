@@ -7,7 +7,7 @@
 
 Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0**, **Global Intelligence**, **Open-Weight LLMs**), active **OpenRouter `:free` API endpoints**, and **trending MCP repositories**—maintained by **[ai0006.com](https://ai0006.com/)**.
 
-> **Snapshot:** `2027-01-02` · **Models Tracked:** `515` · **Leaderboards:** `12` · **Free Endpoints:** `18` · **MCP Servers:** `200`
+> **Snapshot:** `2027-01-02` · **Indexed Sitemap URLs:** `7,619` (`9` languages) · **Models Tracked:** `515` (`487` indexable) · **Leaderboards:** `12` · **Free Endpoints:** `18` · **MCP Servers:** `200` · **AI Tools:** `581` · **Comparisons:** `430` · **Alternatives:** `290` · **Use-Case Guides:** `120` · **Coding Rules:** `144` · **Glossary Terms:** `200` · **Prompts:** `80` · **Interactive Tools:** `26` · **AI Opportunities:** `60` · **HF Trending:** `25`  
 > **Zero-Fabrication Policy:** Every number comes from verified upstream records. Missing metrics are marked `N/A`. See [`METHODOLOGY.md`](./METHODOLOGY.md).
 
 ---
@@ -26,7 +26,10 @@ Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0*
 | **MCP Config Generator** | 200 MCP servers (e.g. [shadcn MCP](https://ai0006.com/mcp/shadcn-mcp), [Semgrep MCP](https://ai0006.com/mcp/semgrep-mcp), [Meta Ads MCP](https://ai0006.com/mcp/meta-ads-mcp), [Serena MCP](https://ai0006.com/mcp/serena-mcp)) with Cursor / Claude Code / Windows `cmd /c` JSON | [ai0006.com/tools/mcp-config-generator](https://ai0006.com/tools/mcp-config-generator) |
 | **Claude Code Config Builder** | Least-privilege `.claude/settings.json` deny rules & `CLAUDE.md` templates | [ai0006.com/tools/claude-code-config](https://ai0006.com/tools/claude-code-config) |
 | **AI Chat Playground** | Side-by-side multi-model prompt cost & latency comparator | [ai0006.com/tools/ai-chat-playground](https://ai0006.com/tools/ai-chat-playground) |
-| **AI PPT Generator** | Structured slide outline builder with instant `.pptx` PowerPoint export | [ai0006.com/tools/ai-ppt-generator](https://ai0006.com/tools/ai-ppt-generator) |
+| **AI PPT Generator** | Client-side 16:9 slide outline builder (`pptxgenjs`) with native editable `.pptx` export | [ai0006.com/tools/ai-ppt-generator](https://ai0006.com/tools/ai-ppt-generator) |
+| **Custom PPT Design** | Bespoke executive, keynote, board & research decks with editable `.pptx` delivery | [ai0006.com/ppt-custom](https://ai0006.com/ppt-custom) |
+| **ai0006 AI Studio** | Unified multi-model chat, image generation & async video workspace (`BYOK` or credits) | [ai0006.com/studio](https://ai0006.com/studio) |
+| **About ai0006.com** | Platform mission, 5 core modules, and zero-fabrication data honesty policy | [ai0006.com/about](https://ai0006.com/about) |
 | **AI Subscription vs API Calculator** | Compare $20/mo ChatGPT/Claude subscriptions vs. pay-as-you-go token API spend | [ai0006.com/tools/ai-subscription-vs-api-calculator](https://ai0006.com/tools/ai-subscription-vs-api-calculator) |
 | **MCP Error Troubleshooter** | Interactive diagnostics for `ENOENT`, Windows `cmd /c`, and stdio/SSE MCP errors | [ai0006.com/tools/mcp-error-troubleshooter](https://ai0006.com/tools/mcp-error-troubleshooter) |
 | **OpenRouter Free Quota Planner** | Plan daily `:free` request budgets across 18 live OpenRouter & no-card pools | [ai0006.com/tools/openrouter-free-quota-planner](https://ai0006.com/tools/openrouter-free-quota-planner) |
@@ -138,7 +141,7 @@ Consume directly from `data/`:
 - `data/free-models.json` — 18 active OpenRouter free endpoints
 - `data/free-api-catalog.json` — Curated no-card free-tier provider reset rules
 - `data/mcp-trending.json` — Top 30 trending GitHub MCP repositories
-- `data/models-pricing.json` — 514 models pricing, context, and benchmark metadata
+- `data/models-pricing.json` — 515 models pricing, context, and benchmark metadata
 - `data/mcp-servers-index.json` — 200 MCP server presets
 
 ### Live Changelogs, Badges & Hubs on ai0006.com
