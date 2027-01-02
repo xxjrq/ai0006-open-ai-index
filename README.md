@@ -7,7 +7,7 @@
 
 Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0**, **Global Intelligence**, **Open-Weight LLMs**), active **OpenRouter `:free` API endpoints**, and **trending MCP repositories**—maintained by **[ai0006.com](https://ai0006.com/)**.
 
-> **Snapshot:** `2027-01-01` · **Models Tracked:** `514` (`486` indexable) · **Leaderboards:** `12` · **Free Endpoints:** `18` · **MCP Servers:** `200` · **AI Tools:** `581` · **Comparisons:** `430` · **Alternatives:** `290` · **Use-Case Guides:** `120` · **Coding Rules:** `144` · **Glossary Terms:** `200` · **Prompts:** `80` · **Interactive Tools:** `26` · **AI Opportunities:** `60` · **HF Trending:** `25`  
+> **Snapshot:** `2027-01-02` · **Models Tracked:** `515` · **Leaderboards:** `12` · **Free Endpoints:** `18` · **MCP Servers:** `200`
 > **Zero-Fabrication Policy:** Every number comes from verified upstream records. Missing metrics are marked `N/A`. See [`METHODOLOGY.md`](./METHODOLOGY.md).
 
 ---

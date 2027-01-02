@@ -11,9 +11,9 @@ This repository is an automated open-data snapshot generated from verified publi
 
 ## Latest Snapshot Summary
 
-- **Snapshot Date:** `2026-12-31`
-- **Synced Timestamp:** `2026-12-31T01:41:03.282Z`
-- **Models Tracked:** `516`
+- **Snapshot Date:** `2027-01-02`
+- **Synced Timestamp:** `2027-01-02T09:27:24.757Z`
+- **Models Tracked:** `515`
 - **Live Free Endpoints:** `18`
 - **Leaderboards Exported:** `12`
 - **MCP Servers Indexed:** `200`

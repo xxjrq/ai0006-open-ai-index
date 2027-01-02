@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31",
-  "syncedAt": "2026-12-31T01:41:03.282Z",
+  "updatedAt": "2027-01-02",
+  "syncedAt": "2027-01-02T09:27:24.757Z",
   "sourceUrl": "https://openrouter.ai/api/v1/models",
   "ai0006Url": "https://ai0006.com/free-llm-api",
   "count": 18,
@@ -14,7 +14,7 @@
       "contextLength": 1048576,
       "modality": "text->text",
       "openWeights": true,
-      "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing..."
+      "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts..."
     },
     {
       "id": "google/lyria-4",
@@ -107,7 +107,7 @@
     {
       "id": "z-ai/glm-5.3:free",
       "slug": "z-ai-glm-5-3-free",
-      "ai0006ModelUrl": null,
+      "ai0006ModelUrl": "https://ai0006.com/models/z-ai-glm-5-3-free",
       "name": "Z.ai: GLM 5.3 (free)",
       "provider": "Z Ai",
       "contextLength": 1048576,
@@ -152,7 +152,7 @@
       "id": "google/gemma-4-26b-a4b-it:free",
       "slug": "google-gemma-4-26b-a4b-it-free",
       "ai0006ModelUrl": "https://ai0006.com/models/google-gemma-4-26b-a4b-it-free",
-      "name": "Google: Gemma 4 26B A4B (free)",
+      "name": "Google: Gemma 4 26B A4B  (free)",
       "provider": "Google",
       "contextLength": 262144,
       "modality": "text+image+video->text",

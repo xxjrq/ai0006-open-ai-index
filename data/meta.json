@@ -1,9 +1,19 @@
 {
-  "updatedAt": "2027-01-01",
-  "syncedAt": "2026-12-31T01:41:03.282Z",
+  "updatedAt": "2027-01-02",
+  "syncedAt": "2027-01-02T09:27:24.757Z",
   "siteUrl": "https://ai0006.com",
   "repository": "xxjrq/ai0006-open-ai-index",
   "sources": [
+    {
+      "source": "ai0006-health",
+      "status": "ok",
+      "count": 515
+    },
+    {
+      "source": "ai0006-free-changelog",
+      "status": "ok",
+      "count": 18
+    },
     {
       "source": "openrouter-models",
       "status": "ok",
@@ -21,8 +31,8 @@
     }
   ],
   "counts": {
-    "modelsTotal": 514,
-    "modelsIndexable": 486,
+    "modelsTotal": 515,
+    "modelsIndexable": 487,
     "freeModelsLive": 18,
     "leaderboards": 12,
     "mcpServers": 200,
