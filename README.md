@@ -7,7 +7,7 @@
 
 Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0**, **Global Intelligence**, **Open-Weight LLMs**), active **OpenRouter `:free` API endpoints**, and **trending MCP repositories**—maintained by **[ai0006.com](https://ai0006.com/)**.
 
-> **Snapshot:** `2027-01-02` · **Indexed Sitemap URLs:** `7,619` (`9` languages) · **Models Tracked:** `515` (`487` indexable) · **Leaderboards:** `12` · **Free Endpoints:** `18` · **MCP Servers:** `200` · **AI Tools:** `581` · **Comparisons:** `430` · **Alternatives:** `290` · **Use-Case Guides:** `120` · **Coding Rules:** `144` · **Glossary Terms:** `200` · **Prompts:** `80` · **Interactive Tools:** `26` · **AI Opportunities:** `60` · **HF Trending:** `25`  
+> **Snapshot:** `2027-01-02` · **Indexed Sitemap URLs:** `8,129` (`9` languages) · **Models Tracked:** `515` (`487` indexable) · **Leaderboards:** `12` · **Free Endpoints:** `18` · **MCP Servers:** `200` · **AI Tools:** `581` · **Comparisons:** `460` · **Alternatives:** `332` · **Use-Case Guides:** `150` · **Coding Rules:** `144` · **Glossary Terms:** `200` · **Prompts:** `110` · **Interactive Tools:** `26` (`10` PPT templates) · **AI Opportunities:** `60` · **HF Trending:** `25`  
 > **Zero-Fabrication Policy:** Every number comes from verified upstream records. Missing metrics are marked `N/A`. See [`METHODOLOGY.md`](./METHODOLOGY.md).
 
 ---
@@ -26,7 +26,7 @@ Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0*
 | **MCP Config Generator** | 200 MCP servers (e.g. [shadcn MCP](https://ai0006.com/mcp/shadcn-mcp), [Semgrep MCP](https://ai0006.com/mcp/semgrep-mcp), [Meta Ads MCP](https://ai0006.com/mcp/meta-ads-mcp), [Serena MCP](https://ai0006.com/mcp/serena-mcp)) with Cursor / Claude Code / Windows `cmd /c` JSON | [ai0006.com/tools/mcp-config-generator](https://ai0006.com/tools/mcp-config-generator) |
 | **Claude Code Config Builder** | Least-privilege `.claude/settings.json` deny rules & `CLAUDE.md` templates | [ai0006.com/tools/claude-code-config](https://ai0006.com/tools/claude-code-config) |
 | **AI Chat Playground** | Side-by-side multi-model prompt cost & latency comparator | [ai0006.com/tools/ai-chat-playground](https://ai0006.com/tools/ai-chat-playground) |
-| **AI PPT Generator** | Client-side 16:9 slide outline builder (`pptxgenjs`) with native editable `.pptx` export | [ai0006.com/tools/ai-ppt-generator](https://ai0006.com/tools/ai-ppt-generator) |
+| **AI PPT Generator** | Client-side 16:9 slide outline builder (`pptxgenjs`) with `10` commercial templates & editable `.pptx` export | [ai0006.com/tools/ai-ppt-generator](https://ai0006.com/tools/ai-ppt-generator) |
 | **Custom PPT Design** | Bespoke executive, keynote, board & research decks with editable `.pptx` delivery | [ai0006.com/ppt-custom](https://ai0006.com/ppt-custom) |
 | **ai0006 AI Studio** | Unified multi-model chat, image generation & async video workspace (`BYOK` or credits) | [ai0006.com/studio](https://ai0006.com/studio) |
 | **About ai0006.com** | Platform mission, 5 core modules, and zero-fabrication data honesty policy | [ai0006.com/about](https://ai0006.com/about) |
@@ -38,13 +38,13 @@ Open JSON & Markdown mirror of live AI model leaderboards (**Terminal-Bench 4.0*
 | **Live SVG Badges Builder** | Auto-updating SVG badges for GitHub READMEs (`:free` API & model specs) | [ai0006.com/badges](https://ai0006.com/badges) |
 | **AI News & Model Updates** | Daily verified LLM releases, API price cuts & benchmark updates | [ai0006.com/ai-news](https://ai0006.com/ai-news) |
 | **AI Opportunities & Blueprints** | 60 bilingual AI agency, micro-SaaS & workflow automation opportunity blueprints ([ZH-CN](https://ai0006.com/zh-cn/opportunities)) | [ai0006.com/opportunities](https://ai0006.com/opportunities) |
-| **AI Tools & Alternatives Hub** | 581 curated AI tools (e.g. [Serena](https://ai0006.com/ai-tools/serena), [Context7](https://ai0006.com/ai-tools/context7)), 430 comparisons & 290 alternatives | [ai0006.com/ai-tools](https://ai0006.com/ai-tools) |
-| **Head-to-Head Stack Comparisons** | 430 coding/agent/model comparisons (e.g. [Smithery vs Glama](https://ai0006.com/compare/smithery-vs-glama), [TensorZero vs LiteLLM](https://ai0006.com/compare/tensorzero-vs-litellm), [Windsurf vs Cline](https://ai0006.com/compare/windsurf-vs-cline), [LangGraph vs CrewAI](https://ai0006.com/compare/langgraph-vs-crewai)) | [ai0006.com/compare](https://ai0006.com/compare) |
-| **AI & Open-Source Alternatives** | 290 stack migration guides (e.g. [Pydantic AI Alternatives](https://ai0006.com/alternatives/pydantic-ai), [llama.cpp Alternatives](https://ai0006.com/alternatives/llama-cpp)) | [ai0006.com/alternatives](https://ai0006.com/alternatives) |
-| **Best AI Use-Case Guides** | 120 curated workflow stacks (e.g. [Voice Agents for Customer Support](https://ai0006.com/best/ai-voice-agents-customer-support), [MCP Servers for DevOps](https://ai0006.com/best/mcp-servers-for-devops)) | [ai0006.com/best](https://ai0006.com/best) |
+| **AI Tools & Alternatives Hub** | 581 curated AI tools (e.g. [Serena](https://ai0006.com/ai-tools/serena), [Context7](https://ai0006.com/ai-tools/context7)), 460 comparisons & 332 alternatives | [ai0006.com/ai-tools](https://ai0006.com/ai-tools) |
+| **Head-to-Head Stack Comparisons** | 460 coding/agent/model comparisons (e.g. [Smithery vs Glama](https://ai0006.com/compare/smithery-vs-glama), [TensorZero vs LiteLLM](https://ai0006.com/compare/tensorzero-vs-litellm), [Windsurf vs Cline](https://ai0006.com/compare/windsurf-vs-cline), [LangGraph vs CrewAI](https://ai0006.com/compare/langgraph-vs-crewai)) | [ai0006.com/compare](https://ai0006.com/compare) |
+| **AI & Open-Source Alternatives** | 332 stack migration guides (e.g. [Pydantic AI Alternatives](https://ai0006.com/alternatives/pydantic-ai), [llama.cpp Alternatives](https://ai0006.com/alternatives/llama-cpp)) | [ai0006.com/alternatives](https://ai0006.com/alternatives) |
+| **Best AI Use-Case Guides** | 150 curated workflow stacks (e.g. [Voice Agents for Customer Support](https://ai0006.com/best/ai-voice-agents-customer-support), [MCP Servers for DevOps](https://ai0006.com/best/mcp-servers-for-devops)) | [ai0006.com/best](https://ai0006.com/best) |
 | **AI Coding Rules & CLAUDE.md** | 144 Cursor / Claude Code / Windsurf rules (e.g. [MCP Server TypeScript SDK](https://ai0006.com/rules/mcp-server-typescript-sdk), [Claude Code Monorepo CLAUDE.md](https://ai0006.com/rules/claude-code-monorepo-claudemd)) | [ai0006.com/rules](https://ai0006.com/rules) |
 | **AI Engineering Glossary** | 200 technical concepts & specs (e.g. [BYOK Architecture](https://ai0006.com/glossary/byok-architecture), [llms.txt Standard](https://ai0006.com/glossary/llms-txt-standard)) | [ai0006.com/glossary](https://ai0006.com/glossary) |
-| **AI Prompts Library** | 80 developer, coding & workflow prompt templates | [ai0006.com/prompts](https://ai0006.com/prompts) |
+| **AI Prompts Library** | 110 developer, coding & workflow prompt templates | [ai0006.com/prompts](https://ai0006.com/prompts) |
 
 ---
 
